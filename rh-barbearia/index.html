@@ -3,164 +3,198 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RH Barbearia — Barbearia em Bessa · João Pessoa</title>
-<meta name="description" content="RH Barbearia: Mais de uma década cuidando do estilo do Bessa. Agende pelo WhatsApp (83) 99882-4669. Av. Pres. Café Filho, 549 - Sala 3 - Bessa, João Pessoa - PB.">
+<title>RH Barbearia, barbearia em Bessa, João Pessoa</title>
+<meta name="description" content="RH Barbearia: Corte e barba feitos com tempo, do jeito que você pediu. Agende pelo WhatsApp (83) 99882-4669. Av. Pres. Café Filho, 549 - Sala 3 - Bessa, João Pessoa - PB.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#121110;--bg2:#1b1917;--ink:#f3ede4;--mute:#a59d92;--line:#2e2a26;--acc:#B5523B}
-*{box-sizing:border-box;margin:0;padding:0}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.6}
-a{color:inherit;text-decoration:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.demo{background:var(--acc);color:#121110;font-size:13px;font-weight:700;text-align:center;padding:8px 16px;letter-spacing:.02em}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
-.logo{font-family:Fraunces,serif;font-weight:700;font-size:22px;letter-spacing:.01em}
-.logo span{color:var(--acc)}
-nav ul{display:flex;gap:28px;list-style:none;font-size:15px;color:var(--mute)}
-nav ul a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .15s}
+
+.demo{margin:0;font-size:13px;text-align:center;padding:9px 16px;background:var(--demo-bg);color:var(--demo-ink)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;max-width:1120px;margin:0 auto}
+.logo{font-family:var(--display);font-size:22px;font-weight:700;text-decoration:none}
+.btn{display:inline-block;padding:14px 22px;border-radius:var(--r);font-weight:700;font-size:16px;text-decoration:none;background:var(--acc);color:var(--on-acc);transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
-.btn-p{background:var(--acc);color:#121110}
-.btn-g{border:1px solid var(--line);color:var(--ink)}
-.hero{position:relative;padding:96px 0 120px;overflow:hidden;background:linear-gradient(90deg,var(--bg) 30%,rgba(18,17,16,.82) 55%,rgba(18,17,16,.35)),url(https://images.unsplash.com/photo-1523532931495-f51ebf4bc3a2?fm=jpg&q=70&w=1600&auto=format&fit=crop) center/cover}
-.hero:before{display:none;content:"";position:absolute;right:-120px;top:-60px;width:560px;height:760px;transform:rotate(14deg);
- background:repeating-linear-gradient(135deg,var(--acc) 0 22px,transparent 22px 44px);opacity:.09;border-radius:40px}
-.mono{display:none;position:absolute;right:4%;bottom:40px;font-family:Fraunces,serif;font-weight:700;font-size:clamp(120px,22vw,300px);line-height:1;
- color:transparent;-webkit-text-stroke:1.5px var(--acc);opacity:.35;pointer-events:none}
-.kicker{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--mute);border:1px solid var(--line);padding:8px 14px;border-radius:999px}
-.stars{color:var(--acc);letter-spacing:2px}
-h1{font-family:Fraunces,serif;font-weight:700;font-size:clamp(44px,7.5vw,92px);line-height:1.02;margin:24px 0 20px;max-width:12ch}
-.lead{font-size:clamp(18px,2.2vw,22px);color:var(--mute);max-width:34ch;margin-bottom:36px}
-.ctas{display:flex;flex-wrap:wrap;gap:14px;position:relative}
-section{padding:96px 0;border-top:1px solid var(--line)}
-.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.18em;color:var(--acc);font-weight:700;margin-bottom:14px}
-h2{font-family:Fraunces,serif;font-weight:700;font-size:clamp(32px,4.5vw,52px);line-height:1.08;margin-bottom:40px;max-width:18ch}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden}
-.svc{background:var(--bg);padding:32px 28px;transition:background .2s}
-.svc:hover{background:var(--bg2)}
-.svc h3{font-family:Fraunces,serif;font-size:24px;font-weight:500;margin-bottom:8px}
-.svc h3:before{content:"";display:block;width:28px;height:3px;background:var(--acc);margin-bottom:18px}
-.svc p{color:var(--mute);font-size:15px}
-.note{color:var(--mute);font-size:14px;margin-top:20px}
-.about{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
-.about p:not(.eyebrow){font-size:20px;color:var(--ink);opacity:.9}
-.score{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:40px;text-align:center}
-.score b{font-family:Fraunces,serif;font-size:88px;line-height:1;color:var(--acc);display:block}
-.score span{color:var(--mute);font-size:15px}
-.visit{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
-.hours{list-style:none;border:1px solid var(--line);border-radius:20px;overflow:hidden}
-.hours li{display:flex;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid var(--line);font-size:16px}
-.hours li:last-child{border-bottom:0}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.top .btn{padding:10px 18px;font-size:15px}
+
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;max-width:1120px;margin:0 auto;padding:32px 24px 96px;position:relative}
+.rating{margin:0;font-size:15px;color:var(--mute)}
+.stars{color:var(--star);letter-spacing:2px;margin-right:6px}
+h1{font-family:var(--display);margin:14px 0 18px;overflow-wrap:anywhere}
+.lead{font-size:clamp(19px,2.2vw,23px);line-height:1.45;max-width:30ch;margin:0 0 32px;color:var(--mute)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero>*{min-width:0}
+.hero-media{margin:0;position:relative}
+.hero-media img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--line)}
+figcaption,.cap{position:absolute;left:12px;bottom:12px;font-size:12px;background:rgba(0,0,0,.6);color:#fff;padding:3px 9px;border-radius:4px}
+.pole,.stamp{display:none}
+
+section{padding:88px 0}
+h2{font-family:var(--display);font-size:clamp(32px,4.4vw,48px);line-height:1.08;margin:0 0 36px;max-width:20ch}
+.svc{list-style:none;margin:0;padding:0}
+.svc h3{font-family:var(--display);margin:0;font-weight:inherit}
+.svc p{margin:6px 0 0;color:var(--mute)}
+.note{color:var(--mute);font-size:15px;margin:24px 0 0}
+
+.about p{font-size:clamp(20px,2.3vw,25px);line-height:1.5;max-width:40ch;margin:0}
+
+.gal{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:230px 230px;gap:12px}
+.gal div{position:relative;overflow:hidden;border-radius:var(--rimg);background:var(--line)}
+.gal div:first-child{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+
+.visit{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
+.hours{list-style:none;padding:0;margin:0 0 24px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
 .hours li span:last-child{color:var(--mute);text-align:right}
-.addr{margin:24px 0 20px;color:var(--mute)}
-.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:380px}
-.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.6) contrast(1.05)}
-.final{text-align:center;padding:120px 0}
+address{font-style:normal;color:var(--mute);margin:0 0 20px}
+.map{border-radius:var(--rimg);overflow:hidden;background:var(--line);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+.final{text-align:center}
 .final h2{margin:0 auto 28px}
-footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mute);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-.wa{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4);z-index:10}
+footer{padding:28px 0 96px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.wa{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:10}
 .wa svg{width:30px;height:30px;fill:#fff}
-.gal{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:16px}
-.gal img{width:100%;height:340px;object-fit:cover;border-radius:18px;display:block;filter:saturate(.85)}
-.tag{position:absolute;right:16px;bottom:16px;font-size:12px;color:var(--mute);background:rgba(18,17,16,.7);padding:4px 10px;border-radius:999px}
+
+/* ---------- Shaver: poste de barbeiro, família ---------- */
+.t-shaver{--bg:#F1F4F7;--ink:#13223F;--mute:#4A5872;--acc:#D7263D;--on-acc:#fff;--acc2:#1D4E89;--star:#D7263D;--line:#D3DBE4;--r:999px;--rimg:28px;
+ --display:"Bricolage Grotesque",sans-serif;--body:"Figtree",sans-serif;--demo-bg:#13223F;--demo-ink:#F1F4F7}
+.t-shaver h1{font-size:clamp(54px,9vw,116px);font-weight:800;line-height:.92;letter-spacing:-.035em}
+.t-shaver .hero-media{padding-left:44px}
+.t-shaver .hero-media img{border-radius:28px}
+.t-shaver .pole{display:block;position:absolute;left:0;top:6%;bottom:6%;width:26px;border-radius:13px;box-shadow:inset 0 0 0 3px var(--ink);
+ background:repeating-linear-gradient(-45deg,var(--acc) 0 14px,#fff 14px 28px,var(--acc2) 28px 42px,#fff 42px 56px);background-size:100% 79.2px;animation:pole 2.6s linear infinite}
+@keyframes pole{to{background-position:0 79.2px}}
+.t-shaver .svc{display:grid;grid-template-columns:repeat(2,1fr);column-gap:56px}
+.t-shaver .svc li{padding:22px 0;border-top:2px solid var(--ink)}
+.t-shaver .svc h3{font-size:26px;font-weight:700;letter-spacing:-.01em}
+.t-shaver .about{background:var(--ink);color:var(--bg)}
+.t-shaver .about h2{color:#fff}
+
+/* ---------- RH: quadro de barbearia tradicional ---------- */
+.t-rh{--bg:#10261F;--ink:#EEE7D7;--mute:#B4AE9B;--acc:#C9A35B;--on-acc:#10261F;--acc2:#E9C987;--star:#C9A35B;--line:#2B4238;--r:3px;--rimg:3px;
+ --display:"Young Serif",serif;--body:"Instrument Sans",sans-serif;--demo-bg:#C9A35B;--demo-ink:#10261F}
+.t-rh h1{font-size:clamp(56px,8.4vw,108px);font-weight:400;line-height:.98;letter-spacing:-.01em}
+.t-rh .hero-media img{aspect-ratio:1/1;outline:1px solid var(--acc);outline-offset:10px}
+.t-rh .svc{columns:2;column-gap:64px;padding:48px 52px;background:#0B1D17;border:1px solid var(--acc);outline:1px solid var(--acc);outline-offset:7px}
+.t-rh .svc li{break-inside:avoid;padding:14px 0}
+.t-rh .svc h3{display:flex;align-items:baseline;gap:14px;font-size:27px}
+.t-rh .svc h3::after{content:"";flex:1;border-bottom:2px dotted var(--acc);opacity:.55;transform:translateY(-6px)}
+.t-rh .svc p{font-style:italic}
+.t-rh .about{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- G&G: café, conversa, mostarda ---------- */
+.t-gg{--bg:#F2B33D;--ink:#241611;--mute:#4E3526;--acc:#241611;--on-acc:#F2B33D;--acc2:#fff;--star:#241611;--line:rgba(36,22,17,.22);--r:10px;--rimg:14px;
+ --display:"Archivo",sans-serif;--body:"Archivo",sans-serif;--demo-bg:#241611;--demo-ink:#F2B33D}
+.t-gg h1{font-family:"Archivo","Arial Narrow",sans-serif;font-size:clamp(60px,10.5vw,156px);font-weight:900;font-stretch:62%;line-height:.82;letter-spacing:-.01em;text-transform:uppercase}
+.t-gg .logo{font-stretch:75%;font-weight:900}
+.t-gg .hero-media img{border-radius:14px;transform:rotate(1.5deg)}
+.t-gg .stamp{display:grid;place-items:center;position:absolute;left:-36px;top:-30px;width:132px;height:132px;border-radius:50%;background:var(--ink);color:var(--bg);
+ font-weight:800;font-stretch:80%;font-size:17px;line-height:1.1;text-align:center;padding:18px;transform:rotate(-12deg);box-shadow:0 0 0 6px var(--bg),0 0 0 8px var(--ink)}
+.t-gg .svc{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px}
+.t-gg .svc li{padding:20px 0 26px;border-top:3px solid var(--ink)}
+.t-gg .svc h3{font-size:36px;font-weight:900;font-stretch:62%;text-transform:uppercase;line-height:1}
+.t-gg .about{background:var(--ink);color:var(--bg)}
+.t-gg .about p{color:var(--bg)}
+.t-gg h2{font-weight:900;font-stretch:70%;font-size:clamp(40px,6vw,68px);line-height:.95}
+
 @media (max-width:860px){
- .hero{background:linear-gradient(rgba(18,17,16,.78),rgba(18,17,16,.9)),url(https://images.unsplash.com/photo-1523532931495-f51ebf4bc3a2?fm=jpg&q=70&w=1600&auto=format&fit=crop) center/cover}
- .gal{grid-template-columns:1fr}.gal img{height:240px}
- nav ul{display:none}
- .grid{grid-template-columns:1fr 1fr}
- .about,.visit{grid-template-columns:1fr;gap:32px}
- section{padding:72px 0}
- .hero{padding:48px 0 72px}
+ .hero{grid-template-columns:1fr;gap:40px;padding-bottom:64px}
+ .visit{grid-template-columns:1fr;gap:32px}
+ .t-shaver .svc,.t-gg .svc{grid-template-columns:1fr}
+ .t-rh .svc{columns:1;padding:32px 24px}
+ .gal{grid-template-columns:1fr 1fr;grid-template-rows:260px 160px}
+ .gal div:first-child{grid-row:auto;grid-column:span 2}
+ section{padding:64px 0}
+ .t-gg .stamp{left:auto;right:-6px;top:-34px;width:112px;height:112px;font-size:15px}
+ .t-gg h1{font-size:11.5vw}
 }
-@media (max-width:540px){.grid{grid-template-columns:1fr}.mono{opacity:.18}}
+@media (max-width:480px){.top .btn{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
-<div class="demo">Prévia gratuita criada para RH Barbearia · versão de demonstração com fotos ilustrativas</div>
-<header class="wrap">
- <nav>
-  <a class="logo" href="#">RH Barbearia<span>.</span></a>
-  <ul><li><a href="#servicos">Serviços</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#visite">Horários</a></li></ul>
-  <a class="btn btn-p" href="https://wa.me/5583998824669?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20RH%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar</a>
- </nav>
+<body class="t-rh">
+<p class="demo">Prévia gratuita criada para RH Barbearia. As fotos são ilustrativas.</p>
+<header class="top">
+ <a class="logo" href="#">RH Barbearia</a>
+ <a class="btn" href="https://wa.me/5583998824669?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20RH%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar</a>
 </header>
 
 <main>
  <div class="hero">
-  <div class="mono" aria-hidden="true">RH</div>
-  <span class="tag">Foto ilustrativa</span>
-  <div class="wrap">
-   <span class="kicker"><span class="stars">★★★★★</span> 4,9 no Google · 318 avaliações</span>
+  <div>
+   <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span>4,9 no Google, com 318 avaliações</p>
    <h1>RH Barbearia</h1>
-   <p class="lead">Mais de uma década cuidando do estilo do Bessa.</p>
+   <p class="lead">Corte e barba feitos com tempo, do jeito que você pediu.</p>
    <div class="ctas">
-    <a class="btn btn-p" href="https://wa.me/5583998824669?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20RH%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
-    <a class="btn btn-g" href="#visite">Ver horários e endereço</a>
+    <a class="btn" href="https://wa.me/5583998824669?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20RH%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+    <a class="btn alt" href="#visite">Ver horários</a>
    </div>
   </div>
+  <figure class="hero-media">
+   <span class="pole" aria-hidden="true"></span>
+   <span class="stamp">Café por conta da casa</span>
+   <img src="https://images.unsplash.com/photo-1523532931495-f51ebf4bc3a2?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Foto ilustrativa de barbearia">
+   <figcaption>Foto ilustrativa</figcaption>
+  </figure>
  </div>
 
  <section id="servicos">
   <div class="wrap">
-   <p class="eyebrow">Serviços</p>
-   <h2>Tudo para você sair na régua.</h2>
-   <div class="grid">
-<article class="svc"><h3>Corte</h3><p>Técnica e precisão, do social ao moderno.</p></article>
-<article class="svc"><h3>Barba</h3><p>Desenho, toalha quente e navalha.</p></article>
-<article class="svc"><h3>Corte + barba</h3><p>O atendimento completo, sem pressa.</p></article>
-<article class="svc"><h3>Sobrancelha</h3><p>Acabamento que completa o visual.</p></article>
-<article class="svc"><h3>Pigmentação</h3><p>Preenchimento natural para barba e cabelo.</p></article>
-<article class="svc"><h3>Hidratação</h3><p>Cuidado para cabelo e barba.</p></article>
-   </div>
-   <p class="note">Valores e disponibilidade pelo WhatsApp.</p>
+   <h2>Serviços da casa</h2>
+   <ul class="svc">
+    <li><h3>Corte</h3><p>Técnica e precisão, do social ao moderno.</p></li>
+    <li><h3>Barba</h3><p>Desenho, toalha quente e navalha.</p></li>
+    <li><h3>Corte + barba</h3><p>O atendimento completo, sem pressa.</p></li>
+    <li><h3>Sobrancelha</h3><p>Acabamento que completa o visual.</p></li>
+    <li><h3>Pigmentação</h3><p>Preenchimento natural para barba e cabelo.</p></li>
+    <li><h3>Hidratação</h3><p>Cuidado para cabelo e barba.</p></li>
+   </ul>
+   <p class="note">Valores e horários livres pelo WhatsApp.</p>
   </div>
  </section>
 
- <section id="sobre">
-  <div class="wrap about">
-   <div>
-    <p class="eyebrow">Sobre</p>
-    <h2>Quem corta aqui, volta.</h2>
-    <p>Clientes que voltam há mais de dez anos dizem tudo. Na RH, cada corte é feito com atenção aos detalhes e exatamente do jeito que você pediu, num ambiente organizado e de confiança.</p>
-   </div>
-   <div class="score">
-    <b>4,9</b>
-    <span class="stars">★★★★★</span><br>
-    <span>318 avaliações de clientes no Google</span>
-   </div>
-  </div>
- </section>
-
- <section id="galeria">
+ <section class="about">
   <div class="wrap">
-   <p class="eyebrow">Ambiente</p>
-   <h2>Seu espaço, do jeito que o cliente vai ver.</h2>
+   <h2>Tem cliente aqui há mais de dez anos.</h2>
+   <p>Clientes que voltam há mais de dez anos dizem tudo. Na RH, cada corte é feito com atenção aos detalhes e exatamente do jeito que você pediu, num ambiente organizado e de confiança.</p>
+  </div>
+ </section>
+
+ <section>
+  <div class="wrap">
+   <h2>O ambiente</h2>
    <div class="gal">
-    <img src="https://images.unsplash.com/photo-1675599193990-33d71150902b?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Foto ilustrativa de barbearia" loading="lazy">
-    <img src="https://images.unsplash.com/photo-1702865272115-5afdbae975af?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Foto ilustrativa de barbearia" loading="lazy">
-    <img src="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Foto ilustrativa de barbearia" loading="lazy">
+    <div><img src="https://images.unsplash.com/photo-1675599193990-33d71150902b?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Foto ilustrativa de barbearia" loading="lazy"><span class="cap">Foto ilustrativa</span></div>
+    <div><img src="https://images.unsplash.com/photo-1702865272115-5afdbae975af?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Foto ilustrativa de barbearia" loading="lazy"><span class="cap">Foto ilustrativa</span></div>
+    <div><img src="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?fm=jpg&q=70&w=1600&auto=format&fit=crop" alt="Foto ilustrativa de barbearia" loading="lazy"><span class="cap">Foto ilustrativa</span></div>
    </div>
-   <p class="note">Fotos ilustrativas de banco de imagens livre (Unsplash). Na versão final, entram as fotos reais da RH Barbearia.</p>
+   <p class="note">Na versão final, estas fotos são trocadas pelas fotos reais da RH Barbearia.</p>
   </div>
  </section>
 
  <section id="visite">
   <div class="wrap visit">
    <div>
-    <p class="eyebrow">Visite</p>
-    <h2>Horários</h2>
+    <h2>Horários e endereço</h2>
     <ul class="hours">
-<li><span>Segunda</span><span>14h às 19h</span></li>
-<li><span>Terça a sexta</span><span>9h às 19h</span></li>
-<li><span>Sábado</span><span>9h às 14h</span></li>
-<li><span>Domingo</span><span>Fechado</span></li>
+     <li><span>Segunda</span><span>14h às 19h</span></li>
+     <li><span>Terça a sexta</span><span>9h às 19h</span></li>
+     <li><span>Sábado</span><span>9h às 14h</span></li>
+     <li><span>Domingo</span><span>Fechado</span></li>
     </ul>
-    <p class="addr">Av. Pres. Café Filho, 549 - Sala 3 - Bessa, João Pessoa - PB</p>
-    <a class="btn btn-g" href="https://www.google.com/maps/search/?api=1&query=RH%20Barbearia%2C%20Av.%20Pres.%20Caf%C3%A9%20Filho%2C%20549%20-%20Sala%203%20-%20Bessa%2C%20Jo%C3%A3o%20Pessoa%20-%20PB" target="_blank" rel="noopener">Abrir no mapa</a>
+    <address>Av. Pres. Café Filho, 549 - Sala 3 - Bessa, João Pessoa - PB</address>
+    <a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=RH%20Barbearia%2C%20Av.%20Pres.%20Caf%C3%A9%20Filho%2C%20549%20-%20Sala%203%20-%20Bessa%2C%20Jo%C3%A3o%20Pessoa%20-%20PB" target="_blank" rel="noopener">Abrir no mapa</a>
    </div>
    <div class="map"><iframe src="https://www.google.com/maps?q=RH%20Barbearia%2C%20Av.%20Pres.%20Caf%C3%A9%20Filho%2C%20549%20-%20Sala%203%20-%20Bessa%2C%20Jo%C3%A3o%20Pessoa%20-%20PB&output=embed" loading="lazy" title="Mapa de RH Barbearia"></iframe></div>
   </div>
@@ -168,16 +202,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
  <section class="final">
   <div class="wrap">
-   <h2>Seu próximo corte começa com uma mensagem.</h2>
-   <a class="btn btn-p" href="https://wa.me/5583998824669?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20RH%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar agora · (83) 99882-4669</a>
+   <h2>Reserve sua cadeira.</h2>
+   <a class="btn" href="https://wa.me/5583998824669?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20RH%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
   </div>
  </section>
 </main>
 
-<footer><div class="wrap"><span>© RH Barbearia · Bessa · João Pessoa</span><span>(83) 99882-4669</span></div></footer>
+<footer><div class="wrap"><span>RH Barbearia, Bessa, João Pessoa</span><span>WhatsApp (83) 99882-4669</span></div></footer>
 
 <a class="wa" href="https://wa.me/5583998824669?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20RH%20Barbearia%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
- <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6c-3-1.3-5-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.4z"/></svg>
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6c-3-1.3-5-4.3-5.1-4.5-.2-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.4z"/></svg>
 </a>
 </body>
 </html>

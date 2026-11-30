@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "shaver-barbearia",
+    "nome": "Shaver Barbearia",
+    "iniciais": "SB",
+    "bairro": "Bancários, João Pessoa",
+    "slogan": "Corte caprichado para o pai, para o filho e para quem chegar.",
+    "sobre": "Na Shaver, cada atendimento é feito com calma e cuidado — dos pequenos que estão no primeiro corte aos clientes de anos. Ambiente acolhedor, profissionais atenciosos e acabamento caprichado.",
+    "nota": "5,0",
+    "avaliacoes": 149,
+    "endereco": "Rua Rosa Lima dos Santos, 274 - Bancários, João Pessoa - PB",
+    "whatsapp": "(83) 99802-8010",
+    "accent": "#C9A46A",
+    "horarios": [
+      [
+        "Segunda a sexta",
+        "9h às 21h"
+      ],
+      [
+        "Sábado",
+        "9h às 19h"
+      ],
+      [
+        "Domingo",
+        "Fechado"
+      ]
+    ],
+    "servicos": [
+      [
+        "Corte",
+        "Do clássico ao degradê, do jeito que você pedir."
+      ],
+      [
+        "Barba",
+        "Toalha quente, navalha e acabamento alinhado."
+      ],
+      [
+        "Corte + barba",
+        "O combo completo para sair renovado."
+      ],
+      [
+        "Corte infantil",
+        "Paciência e carinho com os pequenos."
+      ],
+      [
+        "Sobrancelha",
+        "Limpeza e desenho na medida do rosto."
+      ],
+      [
+        "Pigmentação",
+        "Barba e cabelo com aspecto mais cheio."
+      ]
+    ],
+    "fotos": [
+      "cadeira_espelho",
+      "corte_tunel",
+      "cadeira_preta",
+      "tijolo"
+    ],
+    "theme": "shaver",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap",
+    "servicos_titulo": "O que a gente faz",
+    "sobre_titulo": "Do primeiro corte ao de sempre.",
+    "final": "Tem horário livre essa semana. Chama no WhatsApp."
+  },
+  {
+    "slug": "rh-barbearia",
+    "nome": "RH Barbearia",
+    "iniciais": "RH",
+    "bairro": "Bessa, João Pessoa",
+    "slogan": "Corte e barba feitos com tempo, do jeito que você pediu.",
+    "sobre": "Clientes que voltam há mais de dez anos dizem tudo. Na RH, cada corte é feito com atenção aos detalhes e exatamente do jeito que você pediu, num ambiente organizado e de confiança.",
+    "nota": "4,9",
+    "avaliacoes": 318,
+    "endereco": "Av. Pres. Café Filho, 549 - Sala 3 - Bessa, João Pessoa - PB",
+    "whatsapp": "(83) 99882-4669",
+    "accent": "#B5523B",
+    "horarios": [
+      [
+        "Segunda",
+        "14h às 19h"
+      ],
+      [
+        "Terça a sexta",
+        "9h às 19h"
+      ],
+      [
+        "Sábado",
+        "9h às 14h"
+      ],
+      [
+        "Domingo",
+        "Fechado"
+      ]
+    ],
+    "servicos": [
+      [
+        "Corte",
+        "Técnica e precisão, do social ao moderno."
+      ],
+      [
+        "Barba",
+        "Desenho, toalha quente e navalha."
+      ],
+      [
+        "Corte + barba",
+        "O atendimento completo, sem pressa."
+      ],
+      [
+        "Sobrancelha",
+        "Acabamento que completa o visual."
+      ],
+      [
+        "Pigmentação",
+        "Preenchimento natural para barba e cabelo."
+      ],
+      [
+        "Hidratação",
+        "Cuidado para cabelo e barba."
+      ]
+    ],
+    "fotos": [
+      "corte_tunel",
+      "tijolo",
+      "cadeira_espelho",
+      "cadeira_preta"
+    ],
+    "theme": "rh",
+    "fonts": "https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap",
+    "servicos_titulo": "Serviços da casa",
+    "sobre_titulo": "Tem cliente aqui há mais de dez anos.",
+    "final": "Reserve sua cadeira."
+  },
+  {
+    "slug": "gg-barbershop",
+    "nome": "G&G Barbershop",
+    "iniciais": "G&G",
+    "bairro": "Bessa, João Pessoa",
+    "slogan": "Bom papo, café de verdade e o corte que você pediu.",
+    "sobre": "Atendimento atencioso, ambiente alto astral e rigor na higiene. Na G&G você é recebido com um bom café e sai com o corte exatamente como imaginou — de pai para filho.",
+    "nota": "5,0",
+    "avaliacoes": 149,
+    "endereco": "R. Bacharel José de Oliveira Curchatuz, 368 - Bessa, João Pessoa - PB",
+    "whatsapp": "(83) 99105-6942",
+    "accent": "#5E8C6A",
+    "horarios": [
+      [
+        "Segunda",
+        "Fechado"
+      ],
+      [
+        "Terça a sábado",
+        "9h às 12h e 14h às 18h"
+      ],
+      [
+        "Domingo",
+        "Fechado"
+      ]
+    ],
+    "servicos": [
+      [
+        "Corte",
+        "Do jeito que você pediu, sem surpresa."
+      ],
+      [
+        "Barba",
+        "Navalha, toalha quente e alinhamento."
+      ],
+      [
+        "Corte + barba",
+        "O combo completo com cafezinho incluso."
+      ],
+      [
+        "Corte infantil",
+        "Os pequenos também saem no estilo."
+      ],
+      [
+        "Sobrancelha",
+        "Limpeza e acabamento natural."
+      ],
+      [
+        "Acabamento",
+        "Pezinho e contorno entre um corte e outro."
+      ]
+    ],
+    "fotos": [
+      "tijolo",
+      "cadeira_preta",
+      "corte_tunel",
+      "cadeira_espelho"
+    ],
+    "theme": "gg",
+    "fonts": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap",
+    "servicos_titulo": "No cardápio",
+    "sobre_titulo": "Senta, pega um café.",
+    "final": "O café já está passando. Marca seu horário."
+  }
+]

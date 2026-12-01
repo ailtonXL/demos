@@ -194,5 +194,239 @@
     "servicos_titulo": "No cardápio",
     "sobre_titulo": "Senta, pega um café.",
     "final": "O café já está passando. Marca seu horário."
+  },
+  {
+    "slug": "barbearia-guedes",
+    "noindex": true,
+    "nome": "Barbearia Guedes",
+    "iniciais": "BG",
+    "bairro": "Manaíra e Bairro dos Estados, João Pessoa",
+    "h1": "Barba feita, negócio fechado",
+    "slogan": "Duas unidades em João Pessoa. Escolha a sua e marque o horário pela internet.",
+    "sobre": "O primeiro corte de uma criança é um momento para a família toda. Na Guedes, quem chega pequeno pode continuar cliente depois de adulto.",
+    "nota": "Unidade Manaíra: 4,9",
+    "avaliacoes": "93",
+    "endereco": "R. Juvenal Mário da Silva, 55 - Manaíra, João Pessoa - PB",
+    "whatsapp": "(83) 99892-1922",
+    "cta": "Agendar horário",
+    "cta_link": "https://cashbarber.com.br/barbeariaguedes",
+    "meta_cta": "Agende seu horário pela internet.",
+    "nota_servicos": "Consulte os outros serviços e os valores com a barbearia.",
+    "selo": "",
+    "unidade1": "Manaíra",
+    "horarios": [
+      [
+        "Segunda a sexta",
+        "10h às 21h"
+      ],
+      [
+        "Sábado",
+        "Até as 18h"
+      ],
+      [
+        "Domingo",
+        "Fechado"
+      ]
+    ],
+    "unidade2": {
+      "nome": "Bairro dos Estados",
+      "endereco": "Av. Maranhão, 665 - Estados, João Pessoa - PB",
+      "horarios": [
+        [
+          "Segunda a sexta",
+          "9h às 21h"
+        ],
+        [
+          "Sábado",
+          "9h às 18h"
+        ],
+        [
+          "Domingo",
+          "Fechado"
+        ]
+      ]
+    },
+    "servicos": [
+      [
+        "Corte",
+        "Conte como você gosta de usar o cabelo."
+      ],
+      [
+        "Barba",
+        "Para sair pronto para o próximo compromisso."
+      ],
+      [
+        "Corte infantil",
+        "O primeiro corte também pode ser aqui."
+      ]
+    ],
+    "fotos": [
+      "cadeira_espelho",
+      "corte_tunel",
+      "tijolo",
+      "cadeira_preta"
+    ],
+    "theme": "guedes",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bevan&family=Work+Sans:wght@400;600;700&display=swap",
+    "servicos_titulo": "Para o dia a dia e para o primeiro corte",
+    "sobre_titulo": "Clientes desde pequenos",
+    "final": "Qual unidade fica melhor para você?"
+  },
+  {
+    "slug": "barbearia-manaira",
+    "noindex": true,
+    "sem_whatsapp": true,
+    "nome": "Barbearia Manaíra",
+    "iniciais": "BM",
+    "bairro": "Manaíra, João Pessoa",
+    "h1": "Barba, cabelo e bigode",
+    "slogan": "Funcionando desde 2007. Ligue para falar com o Sr. Ari.",
+    "sobre": "Desde 2007, a Barbearia Manaíra cuida da barba, do cabelo e do bigode. Hoje também tem manicure e pedicure.",
+    "nota": "4,6",
+    "avaliacoes": "169",
+    "endereco": "Av. Monteiro da Franca, 1071 - Sala 104 - Manaíra, João Pessoa - PB",
+    "whatsapp": "(83) 98671-8265",
+    "cta": "Ligar para (83) 98671-8265",
+    "cta_curto": "Ligar",
+    "cta_link": "tel:+5583986718265",
+    "meta_cta": "Ligue para (83) 98671-8265.",
+    "contato": "Telefone (83) 98671-8265",
+    "nota_servicos": "Consulte valores e horários por telefone.",
+    "selo": "",
+    "horarios": [
+      [
+        "Segunda a sexta",
+        "8h30 às 18h"
+      ],
+      [
+        "Sábado",
+        "8h às 16h"
+      ],
+      [
+        "Domingo",
+        "Fechado"
+      ]
+    ],
+    "servicos": [
+      [
+        "Cabelo",
+        "Do corte de sempre a um novo visual."
+      ],
+      [
+        "Barba",
+        "Para manter, aparar ou tirar."
+      ],
+      [
+        "Bigode",
+        "Porque ele também merece atenção."
+      ],
+      [
+        "Manicure e pedicure",
+        "Para cuidar das mãos e dos pés."
+      ]
+    ],
+    "fotos": [
+      "tijolo",
+      "cadeira_espelho",
+      "cadeira_preta",
+      "corte_tunel"
+    ],
+    "theme": "manaira",
+    "fonts": "https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Shrikhand&display=swap",
+    "servicos_titulo": "Do bigode ao pé",
+    "sobre_titulo": "Uma história que começou em 2007",
+    "final": "Ligue e combine seu horário."
+  },
+  {
+    "slug": "dr-josinaldo-filho",
+    "modelo": "ortodontia",
+    "noindex": true,
+    "nome": "Dr. Josinaldo Filho",
+    "iniciais": "JF",
+    "bairro": "Bancários, João Pessoa",
+    "h1": "Cada dente no seu lugar",
+    "slogan": "Ortodontia com propósito e precisão, com aparelho ou alinhador invisível.",
+    "sobre": "Na consulta, você tira suas dúvidas e conversa com o Dr. Josinaldo sobre o seu caso.",
+    "nota": "5,0",
+    "avaliacoes": "62",
+    "endereco": "R. Empresário João Rodrigues Alves, 55 - Sala 206, Empresarial Júlio Faustino - Bancários, João Pessoa - PB",
+    "whatsapp": "(83) 99893-4064",
+    "wa_link": "https://wa.me/message/3ZULVBLSBJLWN1",
+    "contato": "Telefone (83) 99893-4064",
+    "registro": "Número do CRO a incluir na versão final",
+    "horarios": [
+      [
+        "Segunda a sexta",
+        "9h às 18h"
+      ],
+      [
+        "Sábado",
+        "8h às 13h"
+      ],
+      [
+        "Domingo",
+        "Fechado"
+      ]
+    ],
+    "servicos": [
+      [
+        "Alinhadores invisíveis",
+        "Placas removíveis e discretas."
+      ],
+      [
+        "Aparelho ortodôntico",
+        "Bráquetes e fio, com manutenções durante o tratamento."
+      ],
+      [
+        "Aparelho estético",
+        "Uma opção de aparelho mais discreta."
+      ],
+      [
+        "Ortodontia infantil",
+        "Atendimento ortodôntico para crianças."
+      ]
+    ],
+    "servicos_titulo": "Conheça os tratamentos",
+    "sobre_titulo": "Especialista em Ortodontia",
+    "final": "Agende sua consulta."
+  },
+  {
+    "slug": "dra-samara-luize",
+    "modelo": "odonto",
+    "noindex": true,
+    "nome": "Dra. Samara Luize",
+    "iniciais": "SL",
+    "bairro": "Bancários, João Pessoa",
+    "h1": "Tem medo de dentista? Pode contar.",
+    "slogan": "A Dra. Samara quer ajudar você a perder esse medo. Marque o que te deixa nervoso e conte a ela antes da consulta.",
+    "sobre": "Pode ser o barulho, a anestesia ou uma experiência ruim. Contar isso antes da consulta ajuda a começar a conversa.",
+    "nota": "5,0",
+    "avaliacoes": "88",
+    "endereco": "R. Empresário João Rodrigues Alves, 125 - Sala 502 B, Delta Center - Bancários, João Pessoa - PB",
+    "whatsapp": "(83) 99812-4115",
+    "registro": "Cirurgiã-dentista, CRO-PB 7299",
+    "horarios": [
+      [
+        "Segunda a sexta",
+        "9h às 21h"
+      ],
+      [
+        "Sábado e domingo",
+        "Fechado"
+      ]
+    ],
+    "servicos": [
+      [
+        "Clareamento dental",
+        "Feito com orientação profissional."
+      ],
+      [
+        "Tratamento de canal",
+        "Trata a infecção e busca preservar o dente natural."
+      ]
+    ],
+    "servicos_titulo": "Tratamentos",
+    "sobre_titulo": "Falar do medo já é um começo",
+    "final": "Vamos marcar sua consulta?"
   }
 ]

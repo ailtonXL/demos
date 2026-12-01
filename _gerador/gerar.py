@@ -1,4 +1,4 @@
-import json, os, html, urllib.parse
+import json, os, sys, html, urllib.parse
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 
@@ -6,6 +6,14 @@ def modelo(nome):
     return open(os.path.join(AQUI, f"template-{nome}.html"), encoding="utf-8").read()
 
 leads = json.load(open(os.path.join(os.path.dirname(__file__), "leads.json"), encoding="utf-8"))
+
+# Com slugs na linha de comando, gera só esses demos: python gerar.py slug1 slug2
+escolhidos = sys.argv[1:]
+faltando = set(escolhidos) - {l["slug"] for l in leads}
+if faltando:
+    sys.exit(f"slug não encontrado: {', '.join(sorted(faltando))}")
+if escolhidos:
+    leads = [l for l in leads if l["slug"] in escolhidos]
 
 U = "https://images.unsplash.com/photo-{}?fm=jpg&q=70&w=1600&auto=format&fit=crop"
 IMG = {
@@ -22,7 +30,11 @@ def horarios_html(h):
 
 def servicos_html(s):
     return "\n".join(
-        f'    <li><h3>{html.escape(n)}</h3><p>{html.escape(t)}</p></li>' for n, t in s
+        f'    <li><h3>{html.escape(n)}</h3><p>{html.escape(t)}</p>'
+        # O preço é opcional.
+        + "".join(f'<strong class="preco">{html.escape(p)}</strong>' for p in preco)
+        + "</li>"
+        for n, t, *preco in s
     )
 
 FLUTUANTE = """<a class="wa" href="{{WA_LINK}}" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">

@@ -428,5 +428,173 @@
     "servicos_titulo": "Tratamentos",
     "sobre_titulo": "Falar do medo já é um começo",
     "final": "Vamos marcar sua consulta?"
+  },
+  {
+    "slug": "suprema-odontologia",
+    "modelo": "implante",
+    "noindex": true,
+    "nome": "Suprema Odontologia Avançada",
+    "iniciais": "SO",
+    "bairro": "Centenário, Campina Grande",
+    "h1": "Perdeu um dente? Vamos conversar.",
+    "slogan": "Conheça os tratamentos com implantes e a ortodontia da Suprema. Depois, ligue para marcar sua avaliação.",
+    "sobre": "Conte há quanto tempo você está assim, o que incomoda e o que já tentou. Aproveite para perguntar sobre as etapas, os prazos e os valores.",
+    "nota": "5,0",
+    "avaliacoes": "196",
+    "endereco": "R. Duque de Caxias, 368 - Sala 403, World Medical Center - Centenário, Campina Grande - PB",
+    "whatsapp": "(83) 99855-7919",
+    "cta": "Ligar para (83) 99855-7919",
+    "cta_curto": "Ligar",
+    "cta_link": "tel:+5583998557919",
+    "contato": "Telefone (83) 99855-7919",
+    "registro": "Responsável técnico e CRO a incluir na versão final",
+    "horarios": [
+      [
+        "Segunda a sexta",
+        "9h às 18h"
+      ],
+      [
+        "Sábado e domingo",
+        "Fechado"
+      ]
+    ],
+    "servicos": [],
+    "servicos_titulo": "O que você quer resolver?",
+    "sobre_titulo": "Leve suas dúvidas para a avaliação",
+    "final": "Ligue e marque sua avaliação."
+  },
+  {
+    "slug": "hans-barbearia",
+    "noindex": true,
+    "nome": "Hans Barbearia",
+    "iniciais": "HB",
+    "bairro": "Centro, Campina Grande",
+    "h1": "Estilo, presença e atenção aos detalhes",
+    "slogan": "Na Praça Coronel Antônio Pessoa. Veja os preços e marque pela internet.",
+    "sobre": "Tem esfoliação, vaporizador de ozônio, toalha quente e massagem. Para terminar, body splash.",
+    "nota": "4,9",
+    "avaliacoes": "673",
+    "endereco": "Praça Cel. Antônio Pessoa, 78 - Centro, Campina Grande - PB",
+    "whatsapp": "(83) 98608-2016",
+    "cta": "Escolher horário",
+    "cta_link": "https://sites.appbarber.com.br/5",
+    "meta_cta": "Agende seu horário pela internet.",
+    "nota_servicos": "Preços e tempos vistos no AppBarber em 01/12/2026. Confirme na agenda, onde você também encontra os outros serviços.",
+    "selo": "",
+    "horarios": [
+      [
+        "Segunda a sexta",
+        "Até as 19h"
+      ],
+      [
+        "Sábado",
+        "Até as 17h"
+      ],
+      [
+        "Domingo",
+        "Fechado"
+      ]
+    ],
+    "servicos": [
+      [
+        "Corte",
+        "30 minutos",
+        "R$ 50"
+      ],
+      [
+        "Barba",
+        "30 minutos",
+        "R$ 45"
+      ],
+      [
+        "Corte e barba",
+        "1 hora",
+        "R$ 90"
+      ],
+      [
+        "Barba Premium",
+        "45 minutos",
+        "R$ 70"
+      ],
+      [
+        "Selagem",
+        "45 minutos, preço inicial",
+        "R$ 105"
+      ],
+      [
+        "Sobrancelha na navalha",
+        "15 minutos",
+        "R$ 20"
+      ]
+    ],
+    "fotos": [
+      "cadeira_preta",
+      "corte_tunel",
+      "cadeira_espelho",
+      "tijolo"
+    ],
+    "theme": "hans",
+    "fonts": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Hanken+Grotesk:wght@400;700&display=swap",
+    "servicos_titulo": "Quanto custa e quanto tempo leva",
+    "sobre_titulo": "Barba Premium, em 45 minutos",
+    "final": "Agora é só escolher o horário."
+  },
+  {
+    "slug": "biel-barber-club",
+    "noindex": true,
+    "nome": "Biel Barber Club",
+    "iniciais": "BB",
+    "bairro": "Monte Santo, Campina Grande",
+    "h1": "O lugar ideal para homens de respeito",
+    "slogan": "Sua barbearia no Monte Santo. Chame no WhatsApp para marcar.",
+    "sobre": "É assim o espaço da Biel, na Rua Olegário Maciel, 318.",
+    "nota": "5,0",
+    "avaliacoes": "274",
+    "endereco": "R. Olegário Maciel, 318 - Monte Santo, Campina Grande - PB",
+    "whatsapp": "(83) 99938-1317",
+    "wa_link": "https://wa.me/message/KRS2MX32TCRNH1",
+    "meta_cta": "Agende pelo WhatsApp.",
+    "contato": "Telefone (83) 99938-1317",
+    "nota_servicos": "Consulte valores e horários pelo WhatsApp.",
+    "selo": "",
+    "horarios": [
+      [
+        "Segunda a sábado",
+        "8h às 19h"
+      ],
+      [
+        "Domingo",
+        "Consulte no WhatsApp"
+      ]
+    ],
+    "servicos": [
+      [
+        "Corte",
+        "Mostre uma foto ou conte como você quer."
+      ],
+      [
+        "Degradê",
+        "Escolha a altura com o barbeiro."
+      ],
+      [
+        "Barba",
+        "Combine o formato antes de começar."
+      ],
+      [
+        "Barboterapia",
+        "Pergunte pelo WhatsApp como funciona."
+      ]
+    ],
+    "fotos": [
+      "tijolo",
+      "cadeira_preta",
+      "cadeira_espelho",
+      "corte_tunel"
+    ],
+    "theme": "biel",
+    "fonts": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&family=Unbounded:wght@800&display=swap",
+    "servicos_titulo": "Cabelo, barba e barboterapia",
+    "sobre_titulo": "Tijolinho na parede, luz azul no teto",
+    "final": "Chame a Biel e marque seu horário."
   }
 ]

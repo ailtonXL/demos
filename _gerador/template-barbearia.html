@@ -139,7 +139,48 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .t-manaira .svc h3{font-size:36px;color:var(--acc);line-height:1.1}
 .t-manaira .about{background:var(--acc2);color:#fff}
 
+/* ---------- Hans: prata, preto e tabela de preços ---------- */
+.t-hans{--bg:#D5DADD;--ink:#191C20;--mute:#464D54;--acc:#191C20;--on-acc:#fff;--acc2:#3D5A73;--star:#191C20;--line:#A9B1B7;--r:0;--rimg:0;
+ --display:"Bodoni Moda",serif;--body:"Hanken Grotesk",sans-serif;--demo-bg:#191C20;--demo-ink:#fff}
+.t-hans .stars{display:none}
+.t-hans .logo{font-size:25px}
+.t-hans .hero{grid-template-columns:1fr 1fr;gap:0;align-items:stretch;max-width:none;padding:0}
+.t-hans .hero>div{padding:72px 56px 72px max(24px,calc(100% - 536px));align-self:center}
+.t-hans .hero-media img{height:100%;min-height:600px;aspect-ratio:auto;filter:grayscale(1)}
+.t-hans .gal img{filter:grayscale(1)}
+.t-hans h1{font-size:clamp(46px,5.6vw,84px);font-weight:600;line-height:1.02;letter-spacing:-.03em;overflow-wrap:normal;text-wrap:balance}
+.t-hans h2{font-weight:600;font-variation-settings:"opsz" 24}
+.t-hans #servicos{background:#fff}
+.t-hans .svc{display:grid;grid-template-columns:1fr 1fr;column-gap:72px}
+.t-hans .svc li{display:grid;grid-template-columns:1fr auto;gap:0 24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.t-hans .svc h3{font-size:28px;font-weight:600;font-variation-settings:"opsz" 11;line-height:1.15}
+.t-hans .svc p{grid-row:2}
+.t-hans .preco{font:700 27px/1.1 var(--body);font-variant-numeric:tabular-nums;white-space:nowrap}
+.t-hans .about{background:var(--ink);color:#fff}
+
+/* ---------- Biel: parede de tijolinho e luz azul ---------- */
+.t-biel{--bg:#EAF0FB;--ink:#14204D;--mute:#46517B;--acc:#1B45E0;--on-acc:#fff;--acc2:#A4462F;--star:#A4462F;--line:#BAC8E8;--r:14px;--rimg:14px;
+ --display:"Unbounded",sans-serif;--body:"Rubik",sans-serif;--demo-bg:#14204D;--demo-ink:#fff;
+ --tijolo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='56'%3E%3Cpath fill='%23D9A48F' d='M0 0h88v56H0z'/%3E%3Cpath fill='%23A4462F' d='M2 2h84v24H2zM0 30h42v24H0zM46 30h42v24H46z'/%3E%3Cpath fill='%23B5573D' d='M2 2h84v5H2zM46 30h42v5H46z'/%3E%3C/svg%3E")}
+.t-biel .logo{font-size:18px}
+.t-biel h1{font-size:clamp(36px,4.9vw,66px);font-weight:800;line-height:1.08;letter-spacing:-.04em;overflow-wrap:normal}
+.t-biel h2{font-size:clamp(27px,3.6vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.15;text-wrap:balance}
+.t-biel .hero-media{padding:64px 40px 40px;background:var(--tijolo);border-radius:14px}
+.t-biel .hero-media img{border-radius:6px}
+.t-biel .hero-media figcaption{left:52px;bottom:52px}
+.t-biel .pole{display:block;position:absolute;left:24px;right:24px;top:24px;height:10px;border-radius:5px;background:#DDF0FF;box-shadow:0 0 10px 4px #5AA9FF,0 8px 44px 14px rgba(40,110,255,.85)}
+.t-biel .svc{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px}
+.t-biel .svc h3{font-size:25px;font-weight:800;letter-spacing:-.02em;color:var(--acc)}
+.t-biel .about{background:var(--tijolo);padding:64px 0}
+.t-biel .about .wrap{max-width:1072px;background:var(--ink);color:#fff;padding:56px;border-radius:14px}
+
 @media (max-width:860px){
+ .t-hans .hero,.t-hans .svc,.t-biel .svc{grid-template-columns:1fr}
+ .t-hans .hero>div{padding:36px 24px 48px}
+ .t-hans .hero-media img{height:auto;min-height:0;aspect-ratio:4/3}
+ .t-biel .hero-media{padding:56px 20px 20px}
+ .t-biel .hero-media figcaption{left:32px;bottom:32px}
+ .t-biel .about .wrap{margin:0 16px;padding:36px 24px}
  .t-guedes .svc,.t-manaira .svc{grid-template-columns:1fr;gap:26px}
  .t-guedes .hero-media img{aspect-ratio:4/3}
  .t-guedes .map,.t-guedes .map iframe{min-height:360px}

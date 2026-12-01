@@ -1,42 +1,100 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
-  <title>Ediane Nail Designer | Conceito de site</title>
-  <link rel="stylesheet" href="../beleza-assets/demo.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ediane Nail Designer, em Messejana</title>
+<meta name="description" content="Ediane Nail Designer, em Messejana, Fortaleza. Marque sua visita pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--cetim:#43122F;--sombra:#2D0A1F;--esmalte:#EDB3B5;--fio:#E3BE85;--lado:max(24px,calc(50% - 560px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cetim);color:#FFEDED;font:18px/1.65 Mulish,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--fio);outline-offset:4px}
+.demo{margin:0;padding:9px 16px;text-align:center;font-size:14px;background:var(--sombra)}
+.abertura{position:relative;display:grid;grid-template-columns:1fr minmax(0,46%);min-height:min(820px,calc(100vh - 42px))}
+.texto{display:flex;flex-direction:column;padding:26px 48px 96px max(24px,calc(100% - 640px))}
+.marca{font-weight:700;font-size:19px;margin:0 0 auto}
+h1{font:400 clamp(52px,7.4vw,104px)/.98 Italiana,serif;letter-spacing:-.02em;margin:40px 0 22px;max-width:8ch}
+.texto .convite{margin:0 0 28px;font-size:20px;max-width:32ch}
+.botao{align-self:flex-start;display:inline-block;padding:15px 24px;border-radius:40px 40px 40px 6px;background:var(--esmalte);color:var(--sombra);font-weight:700;text-decoration:none}
+.botao:hover{text-decoration:underline}
+.abertura figure{position:relative;margin:0;min-height:560px}
+.abertura img{position:absolute;width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;right:12px;bottom:12px;padding:3px 9px;background:var(--sombra);font-size:13px}
+.fio{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fio path{fill:none;stroke:var(--fio);stroke-width:3;vector-effect:non-scaling-stroke}
+.visita{padding:88px var(--lado);background:var(--esmalte);color:var(--sombra);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:32px}
+.visita :focus-visible{outline-color:var(--sombra)}
+h2{font:400 clamp(40px,5.4vw,70px)/1 Italiana,serif;margin:0 0 16px}
+.visita p{margin:0}
+.visita .botao{background:var(--sombra);color:#fff;align-self:end}
+footer{padding:24px var(--lado) 40px;font-size:16px}
+footer a{margin-right:20px}
+@media (max-width:760px){
+ .abertura{grid-template-columns:1fr;min-height:0}
+ .texto{padding:24px 24px 48px}
+ h1{margin-top:36px}
+ .abertura figure{min-height:0;aspect-ratio:4/5}
+ .fio{display:none}
+ .visita{padding-block:64px}
+}
+/* Movimento: só para quem não pediu para reduzir. */
+@media (prefers-reduced-motion:no-preference){
+ .botao{transition:transform .18s,background-color .2s,color .2s}
+ .botao:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *,.espera:not(.anda)::before,.espera:not(.anda)::after,.espera:not(.anda) *::before{animation-play-state:paused!important}
+ /* O fio dourado sai das unhas e atravessa a página. */
+ .fio{animation:desenrolar 2.4s .3s cubic-bezier(.5,0,.2,1) both}
+ @keyframes desenrolar{from{clip-path:inset(0 0 0 73%)}to{clip-path:inset(0)}}
+ .abertura figure{overflow:hidden}
+ .abertura figure.espera img{animation:revelar 2.2s cubic-bezier(.2,.7,.2,1) both}
+ @keyframes revelar{from{transform:scale(1.12)}}
+ .visita.espera{overflow-x:clip}
+ .visita.espera h2{animation:pincelar 1s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes pincelar{from{transform:translateX(-36px) skewX(-6deg)}}
+}
+</style>
 </head>
-<body class="" style="--ink:#642439;--paper:#fff3ed;--wash:#f7e3e2;--line:#cda6ae;--shape:45% 45% 1rem 1rem">
-  <header class="shell"><strong class="brand">Ediane Nail Designer</strong><span class="label">Prévia independente</span></header>
-  <main class="shell">
-    <section class="hero" aria-labelledby="titulo">
-      <div class="hero-copy">
-        <p class="place">Nail design em Messejana</p>
-        <h1 id="titulo">Seu próximo look começa pelas unhas</h1>
-        <p class="intro">A proposta reúne inspirações de nail design, localização e contato em uma página para a bio.</p>
-        <div class="actions">
-          <a class="button" href="https://linktr.ee/edianenaildesigner">Abrir contato oficial</a>
-          <a class="secondary" href="#destaques">Ver destaques</a>
-        </div>
-      </div>
-      <figure>
-        <div class="photo"><img src="capa.webp" alt="Mãos com unhas em tom rosado sobre tecido acetinado" width="800" height="1000" fetchpriority="high"></div>
-        <figcaption>Imagem ilustrativa, gerada para esta prévia.</figcaption>
-      </figure>
-    </section>
-    <section id="destaques" class="highlights" aria-labelledby="destaques-titulo">
-      <h2 id="destaques-titulo">Inspirações e visita</h2>
-      <div class="grid">
-        <article class="card"><h3>Inspirações</h3><p>Um espaço para Ediane selecionar os trabalhos que quer mostrar.</p></article>
-        <article class="card"><h3>Visite o estúdio</h3><p>Rua José Hipólito, 1013, sala 03 · Messejana, Fortaleza.</p></article>
-      </div>
-    </section>
-    <section class="contact" aria-labelledby="contato">
-      <h2 id="contato">Vamos conversar?</h2>
-      <a class="button" href="https://linktr.ee/edianenaildesigner">Abrir contato oficial</a>
-    </section>
-  </main>
-  <footer class="shell"><small>Prévia de design sem afiliação com Ediane Nail Designer.</small></footer>
+<body>
+<p class="demo">Prévia independente, sem afiliação com Ediane Nail Designer. A imagem foi gerada para esta prévia.</p>
+<main>
+ <section class="abertura">
+  <div class="texto">
+   <p class="marca">Ediane Nail Designer</p>
+   <h1>Unhas que viram arte</h1>
+   <p class="convite">Conte sua ideia para a Ediane e combine um horário em Messejana.</p>
+   <a class="botao" href="https://wa.me/5585996772982">Chamar no WhatsApp</a>
+  </div>
+  <figure data-anima><img src="capa.webp" alt="Mãos com unhas rosadas e um fio dourado, sobre cetim ameixa" width="800" height="1000" fetchpriority="high"><figcaption>Imagem ilustrativa</figcaption></figure>
+  <svg class="fio" viewBox="0 0 1280 780" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 742C210 650 380 800 610 728S800 520 925 452"/></svg>
+ </section>
+ <section class="visita" data-anima>
+  <div><h2>Em Messejana</h2><p>Rua José Hipólito, 1013, sala 03. Fortaleza.</p></div>
+  <a class="botao" href="https://wa.me/5585996772982">Chamar no WhatsApp</a>
+ </section>
+</main>
+<footer><a href="https://www.instagram.com/edianenailsdesigner/">Instagram</a><a href="https://linktr.ee/edianenaildesigner">Todos os links da Ediane</a></footer>
+<script>
+// Cada [data-anima] começa a se mover quando aparece na tela. Sem este script, a página fica completa e parada.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
 </body>
 </html>

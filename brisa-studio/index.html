@@ -1,1 +1,129 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Conceito de site | Brisa Studio de Beleza</title><style>*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}header,main,footer{width:min(1150px,92%);margin:auto}header{display:flex;justify-content:space-between;gap:1rem;align-items:center;border-bottom:1px solid;padding:1rem 0}header strong{font:600 24px Georgia}header span,small{font-size:14px}a{color:inherit}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}.hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,90px);align-items:center;padding:clamp(24px,6vw,90px) 0}.hero img{display:block;width:100%;height:clamp(320px,46vw,600px);object-fit:cover;border-radius:var(--radius)}h1,h2,h3{font-family:Georgia,serif;line-height:1.07;margin:0}h1{font-size:clamp(48px,7vw,104px);letter-spacing:-.06em}h2{font-size:clamp(32px,5vw,64px);letter-spacing:-.04em}h3{font-size:26px}.place{letter-spacing:.09em;text-transform:uppercase;font-size:14px}.button{display:inline-block;background:var(--ink);color:var(--paper);padding:.75rem 1.1rem;border-radius:4px;text-decoration:none;font-weight:650}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin:1.5rem 0 3rem}.grid article{border-top:1px solid;padding:1rem 0}.band{border-top:1px solid;padding:2rem 0 3rem}footer{border-top:1px solid;padding:1rem 0 2rem}@media(max-width:700px){.hero,.grid{grid-template-columns:1fr}.hero img{height:320px}.grid{gap:.5rem}}</style></head><body style="--ink:#324a64;--paper:#e7f2fc;--radius:28px"><header><strong>Brisa Studio de Beleza</strong><span>Conceito independente</span></header><main><section class="hero"><div><p class="place">Aldeota · Fortaleza, CE</p><h1>Um respiro na sua agenda</h1><p>Uma página enxuta para apresentar o Brisa Express e orientar quem procura uma produção para o dia a dia ou para uma ocasião especial.</p><a class="button" href="#destaques">Ver destaques</a></div><figure style="margin:0"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Fotografia ilustrativa de beleza e salão"><figcaption><small>Imagem ilustrativa</small></figcaption></figure></section><section id="destaques"><h2>Escolha seu momento</h2><div class="grid"><article><h3>Brisa Express</h3><p>Cabelo e maquiagem em uma proposta de produção rápida.</p></article><article><h3>Dry & Go</h3><p>Conheça a opção de escova do studio.</p></article><article><h3>Produção completa</h3><p>Explore a proposta de cabelo e maquiagem para a sua ocasião.</p></article></div></section><section class="band"><h2>Canais oficiais</h2><p><a href="https://brisastudiodebeleza.com/">Ver página do salão</a> · <a href="https://www.instagram.com/brisa.studiodebeleza/">Instagram</a></p></section></main><footer><small>Prévia de design independente, sem afiliação com o salão. Informações e imagens sujeitas a revisão.</small></footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Brisa Studio de Beleza, em Fortaleza</title>
+<meta name="description" content="Brisa Studio de Beleza, na Aldeota. Brisa Express: cabelo e maquiagem em 1 hora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@200;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--pessego:#FFD5A8;--sopro:#FFB67A;--vinho:#74142C;--lado:max(24px,calc(50% - 560px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--pessego);color:var(--vinho);font:17px/1.7 Lexend,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--vinho);outline-offset:4px}
+.demo{margin:0;padding:9px 16px;text-align:center;font-size:13px;background:var(--vinho);color:#fff}
+header{padding:24px var(--lado) 12px;font-weight:600;font-size:19px}
+.abertura{position:relative;overflow:hidden;padding:24px var(--lado) 64px}
+.abertura>:not(.vento){position:relative}
+.vento{position:absolute;left:0;top:0;width:100%;height:100%}
+.vento path{fill:none;stroke:var(--sopro);stroke-width:16;stroke-linecap:round}
+h1{margin:0;font-weight:400;font-size:clamp(25px,3.2vw,40px);line-height:1.2}
+.hora{display:block;font-size:clamp(88px,21vw,272px);font-weight:200;line-height:1;letter-spacing:-.075em;margin-left:-.04em}
+.abertura p{max-width:38ch;margin:16px 0 24px;font-size:20px}
+.botao{display:inline-block;padding:15px 24px;border-radius:4px 24px 24px 4px;background:var(--vinho);color:#fff;font-weight:600;text-decoration:none}
+.botao:hover{text-decoration:underline}
+h2{font-size:clamp(28px,3.6vw,44px);font-weight:400;line-height:1.15;letter-spacing:-.035em;margin:0 0 28px}
+.opcoes{background:var(--vinho);color:#fff;padding:84px var(--lado)}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px 40px;margin:0}
+dt{font-size:22px;font-weight:600;line-height:1.35}
+dd{margin:0}
+.tambem{padding:84px var(--lado)}
+.tambem p{margin:0;max-width:34em;font-size:clamp(20px,2.3vw,27px);line-height:1.5}
+.visita{display:grid;grid-template-columns:1fr 1fr;background:#fff}
+.visita>div{padding:72px 40px 72px max(24px,calc(100% - 560px))}
+.visita figure{position:relative;margin:0;min-height:420px}
+.visita img{position:absolute;width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;left:12px;bottom:12px;padding:3px 9px;background:var(--vinho);color:#fff;font-size:13px}
+footer{padding:24px var(--lado) 40px;font-size:15px}
+footer a{margin-right:20px}
+@media (max-width:760px){
+ .vento{height:52%}
+ dl{grid-template-columns:1fr;gap:4px}
+ dd{margin-bottom:22px}
+ .visita{grid-template-columns:1fr}
+ .visita>div{padding:56px 24px}
+ .visita figure{min-height:320px}
+ .opcoes,.tambem{padding-block:60px}
+}
+/* Movimento: só para quem não pediu para reduzir. */
+@media (prefers-reduced-motion:no-preference){
+ .botao{transition:transform .18s,background-color .2s,color .2s}
+ .botao:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *,.espera:not(.anda)::before,.espera:not(.anda)::after,.espera:not(.anda) *::before{animation-play-state:paused!important}
+ /* O vento é desenhado e continua soprando com a rolagem. */
+ .vento path{stroke-dasharray:1 1;animation:soprar 2s cubic-bezier(.4,0,.2,1) both}
+ .vento path:nth-child(2){animation-delay:.25s}
+ .vento path:nth-child(3){animation-delay:.9s}
+ @keyframes soprar{from{stroke-dashoffset:1.02}}
+ .hora{animation:rajada 1.3s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes rajada{from{transform:translateX(-.18em) skewX(-9deg)}}
+ @supports (animation-timeline:scroll()){
+  .vento{animation:levar linear both;animation-timeline:scroll();animation-range:0 100vh}
+ }
+ @keyframes levar{to{transform:translateX(14%)}}
+ .visita figure{overflow:hidden}
+ .visita.espera img{animation:abrir 1.4s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes abrir{from{transform:scale(1.16) translateX(4%)}}
+}
+</style>
+</head>
+<body>
+<p class="demo">Prévia independente, sem afiliação com o Brisa Studio de Beleza. A foto é ilustrativa.</p>
+<header>Brisa Studio de Beleza</header>
+<main>
+ <section class="abertura">
+  <svg class="vento" viewBox="0 0 1280 620" preserveAspectRatio="none" aria-hidden="true">
+   <path pathLength="1" d="M-40 250C180 130 330 360 590 250S980 90 1320 220"/>
+   <path pathLength="1" d="M-40 330C220 220 400 440 680 320S1040 190 1320 310"/>
+   <path pathLength="1" d="M700 440C820 390 900 500 1040 440S1200 380 1320 410"/>
+  </svg>
+  <h1>Cabelo e maquiagem em <span class="hora">1 hora</span></h1>
+  <p>Com o Brisa Express, você faz os dois na mesma visita.</p>
+  <a class="botao" href="tel:+5585991533743">Ligar para (85) 99153-3743</a>
+ </section>
+ <section class="opcoes">
+  <h2>Outras produções</h2>
+  <dl>
+   <dt>Dry &amp; Go</dt><dd>Para cuidar só do cabelo.</dd>
+   <dt>Produção completa</dt><dd>Escolha a maquiagem e o profissional de sua preferência.</dd>
+   <dt>Sobrancelhas e cílios</dt><dd>Para quem quer cuidar do olhar.</dd>
+  </dl>
+ </section>
+ <section class="tambem">
+  <h2>Também no studio</h2>
+  <p>Corte, coloração, mechas, hidratação, manicure, pedicure, spa dos pés, alongamento de unhas, depilação, limpeza de pele e massagem.</p>
+ </section>
+ <section class="visita" data-anima>
+  <div>
+   <h2>Na Aldeota</h2>
+   <p>Rua Barbosa de Freitas, 1040, loja 1. Fortaleza.</p>
+   <p>Segunda a sábado, das 9h às 19h.</p>
+   <a href="tel:+5585991533743">Ligar para (85) 99153-3743</a>
+  </div>
+  <figure><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Foto ilustrativa de uma escova no salão" loading="lazy"><figcaption>Foto ilustrativa</figcaption></figure>
+ </section>
+</main>
+<footer><a href="https://brisastudiodebeleza.com/">Site atual do studio</a><a href="https://www.instagram.com/brisa.studiodebeleza/">Instagram</a></footer>
+<script>
+// Cada [data-anima] começa a se mover quando aparece na tela. Sem este script, a página fica completa e parada.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
+</body>
+</html>

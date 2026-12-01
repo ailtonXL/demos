@@ -1,0 +1,17 @@
+<script>
+// Cada [data-anima] começa a se mover quando aparece na tela. Sem este script, a página fica completa e parada.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>

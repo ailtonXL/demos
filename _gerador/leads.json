@@ -2,15 +2,13 @@
   {
     "slug": "shaver-barbearia",
     "nome": "Shaver Barbearia",
-    "iniciais": "SB",
     "bairro": "Bancários, João Pessoa",
-    "slogan": "Corte caprichado para o pai, para o filho e para quem chegar.",
-    "sobre": "Na Shaver, cada atendimento é feito com calma e cuidado — dos pequenos que estão no primeiro corte aos clientes de anos. Ambiente acolhedor, profissionais atenciosos e acabamento caprichado.",
+    "slogan": "E para quem mais chegar. Chame no WhatsApp e marque seu horário nos Bancários.",
+    "sobre": "Na Shaver, tem criança no primeiro corte e cliente de muitos anos. Cada um é atendido com calma e cuidado.",
     "nota": "5,0",
     "avaliacoes": 149,
     "endereco": "Rua Rosa Lima dos Santos, 274 - Bancários, João Pessoa - PB",
     "whatsapp": "(83) 99802-8010",
-    "accent": "#C9A46A",
     "horarios": [
       [
         "Segunda a sexta",
@@ -51,30 +49,32 @@
         "Barba e cabelo com aspecto mais cheio."
       ]
     ],
-    "fotos": [
-      "cadeira_espelho",
-      "corte_tunel",
-      "cadeira_preta",
-      "tijolo"
-    ],
     "theme": "shaver",
     "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap",
     "servicos_titulo": "O que a gente faz",
     "sobre_titulo": "Do primeiro corte ao de sempre.",
-    "final": "Tem horário livre essa semana. Chama no WhatsApp."
+    "final": "Tem horário livre essa semana. Chama no WhatsApp.",
+    "h1": "Corte caprichado para o pai e para o filho",
+    "secoes": [
+      "hero",
+      "sobre",
+      "servicos",
+      "foto",
+      "visite",
+      "final"
+    ],
+    "foto": "cadeira_espelho"
   },
   {
     "slug": "rh-barbearia",
     "nome": "RH Barbearia",
-    "iniciais": "RH",
     "bairro": "Bessa, João Pessoa",
     "slogan": "Corte e barba feitos com tempo, do jeito que você pediu.",
-    "sobre": "Clientes que voltam há mais de dez anos dizem tudo. Na RH, cada corte é feito com atenção aos detalhes e exatamente do jeito que você pediu, num ambiente organizado e de confiança.",
+    "sobre": "Na RH, o corte é feito com atenção aos detalhes, num ambiente organizado e de confiança.",
     "nota": "4,9",
     "avaliacoes": 318,
     "endereco": "Av. Pres. Café Filho, 549 - Sala 3 - Bessa, João Pessoa - PB",
     "whatsapp": "(83) 99882-4669",
-    "accent": "#B5523B",
     "horarios": [
       [
         "Segunda",
@@ -119,30 +119,32 @@
         "Cuidado para cabelo e barba."
       ]
     ],
-    "fotos": [
-      "corte_tunel",
-      "tijolo",
-      "cadeira_espelho",
-      "cadeira_preta"
-    ],
     "theme": "rh",
     "fonts": "https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap",
     "servicos_titulo": "Serviços da casa",
-    "sobre_titulo": "Tem cliente aqui há mais de dez anos.",
-    "final": "Reserve sua cadeira."
+    "sobre_titulo": "Conte como você quer",
+    "final": "Reserve sua cadeira.",
+    "h1": "Tem cliente aqui há mais de dez anos",
+    "secoes": [
+      "hero",
+      "sobre",
+      "servicos",
+      "foto",
+      "visite",
+      "final"
+    ],
+    "foto": "corte_tunel"
   },
   {
     "slug": "gg-barbershop",
     "nome": "G&G Barbershop",
-    "iniciais": "G&G",
     "bairro": "Bessa, João Pessoa",
     "slogan": "Bom papo, café de verdade e o corte que você pediu.",
-    "sobre": "Atendimento atencioso, ambiente alto astral e rigor na higiene. Na G&G você é recebido com um bom café e sai com o corte exatamente como imaginou — de pai para filho.",
+    "sobre": "Atendimento atencioso, ambiente alto astral e cuidado com a higiene. Pais e filhos saem com o corte que pediram.",
     "nota": "5,0",
     "avaliacoes": 149,
     "endereco": "R. Bacharel José de Oliveira Curchatuz, 368 - Bessa, João Pessoa - PB",
     "whatsapp": "(83) 99105-6942",
-    "accent": "#5E8C6A",
     "horarios": [
       [
         "Segunda",
@@ -183,23 +185,25 @@
         "Pezinho e contorno entre um corte e outro."
       ]
     ],
-    "fotos": [
-      "tijolo",
-      "cadeira_preta",
-      "corte_tunel",
-      "cadeira_espelho"
-    ],
     "theme": "gg",
     "fonts": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap",
     "servicos_titulo": "No cardápio",
-    "sobre_titulo": "Senta, pega um café.",
-    "final": "O café já está passando. Marca seu horário."
+    "sobre_titulo": "De pai para filho",
+    "final": "O café já está passando. Marca seu horário.",
+    "h1": "Senta, pega um café",
+    "arte": "gg.svg",
+    "secoes": [
+      "hero",
+      "servicos",
+      "sobre",
+      "visite",
+      "final"
+    ]
   },
   {
     "slug": "barbearia-guedes",
     "noindex": true,
     "nome": "Barbearia Guedes",
-    "iniciais": "BG",
     "bairro": "Manaíra e Bairro dos Estados, João Pessoa",
     "h1": "Barba feita, negócio fechado",
     "slogan": "Duas unidades em João Pessoa. Escolha a sua e marque o horário pela internet.",
@@ -212,7 +216,6 @@
     "cta_link": "https://cashbarber.com.br/barbeariaguedes",
     "meta_cta": "Agende seu horário pela internet.",
     "nota_servicos": "Consulte os outros serviços e os valores com a barbearia.",
-    "selo": "",
     "unidade1": "Manaíra",
     "horarios": [
       [
@@ -260,24 +263,26 @@
         "O primeiro corte também pode ser aqui."
       ]
     ],
-    "fotos": [
-      "cadeira_espelho",
-      "corte_tunel",
-      "tijolo",
-      "cadeira_preta"
-    ],
     "theme": "guedes",
     "fonts": "https://fonts.googleapis.com/css2?family=Bevan&family=Work+Sans:wght@400;600;700&display=swap",
     "servicos_titulo": "Para o dia a dia e para o primeiro corte",
     "sobre_titulo": "Clientes desde pequenos",
-    "final": "Qual unidade fica melhor para você?"
+    "final": "Já escolheu a unidade? Marque seu horário.",
+    "secoes": [
+      "hero",
+      "unidades",
+      "sobre",
+      "servicos",
+      "foto",
+      "final"
+    ],
+    "foto": "cadeira_espelho"
   },
   {
     "slug": "barbearia-manaira",
     "noindex": true,
     "sem_whatsapp": true,
     "nome": "Barbearia Manaíra",
-    "iniciais": "BM",
     "bairro": "Manaíra, João Pessoa",
     "h1": "Barba, cabelo e bigode",
     "slogan": "Funcionando desde 2007. Ligue para falar com o Sr. Ari.",
@@ -292,7 +297,6 @@
     "meta_cta": "Ligue para (83) 98671-8265.",
     "contato": "Telefone (83) 98671-8265",
     "nota_servicos": "Consulte valores e horários por telefone.",
-    "selo": "",
     "horarios": [
       [
         "Segunda a sexta",
@@ -325,24 +329,24 @@
         "Para cuidar das mãos e dos pés."
       ]
     ],
-    "fotos": [
-      "tijolo",
-      "cadeira_espelho",
-      "cadeira_preta",
-      "corte_tunel"
-    ],
     "theme": "manaira",
     "fonts": "https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Shrikhand&display=swap",
     "servicos_titulo": "Do bigode ao pé",
     "sobre_titulo": "Uma história que começou em 2007",
-    "final": "Ligue e combine seu horário."
+    "final": "Ligue e combine seu horário.",
+    "secoes": [
+      "hero",
+      "servicos",
+      "sobre",
+      "visite",
+      "final"
+    ]
   },
   {
     "slug": "dr-josinaldo-filho",
     "modelo": "ortodontia",
     "noindex": true,
     "nome": "Dr. Josinaldo Filho",
-    "iniciais": "JF",
     "bairro": "Bancários, João Pessoa",
     "h1": "Cada dente no seu lugar",
     "slogan": "Ortodontia com propósito e precisão, com aparelho ou alinhador invisível.",
@@ -395,7 +399,6 @@
     "modelo": "odonto",
     "noindex": true,
     "nome": "Dra. Samara Luize",
-    "iniciais": "SL",
     "bairro": "Bancários, João Pessoa",
     "h1": "Tem medo de dentista? Pode contar.",
     "slogan": "A Dra. Samara quer ajudar você a perder esse medo. Marque o que te deixa nervoso e conte a ela antes da consulta.",
@@ -434,7 +437,6 @@
     "modelo": "implante",
     "noindex": true,
     "nome": "Suprema Odontologia Avançada",
-    "iniciais": "SO",
     "bairro": "Centenário, Campina Grande",
     "h1": "Perdeu um dente? Vamos conversar.",
     "slogan": "Conheça os tratamentos com implantes e a ortodontia da Suprema. Depois, ligue para marcar sua avaliação.",
@@ -467,7 +469,6 @@
     "slug": "hans-barbearia",
     "noindex": true,
     "nome": "Hans Barbearia",
-    "iniciais": "HB",
     "bairro": "Centro, Campina Grande",
     "h1": "Estilo, presença e atenção aos detalhes",
     "slogan": "Na Praça Coronel Antônio Pessoa. Veja os preços e marque pela internet.",
@@ -480,7 +481,6 @@
     "cta_link": "https://sites.appbarber.com.br/5",
     "meta_cta": "Agende seu horário pela internet.",
     "nota_servicos": "Preços e tempos vistos no AppBarber em 01/12/2026. Confirme na agenda, onde você também encontra os outros serviços.",
-    "selo": "",
     "horarios": [
       [
         "Segunda a sexta",
@@ -527,23 +527,25 @@
         "R$ 20"
       ]
     ],
-    "fotos": [
-      "cadeira_preta",
-      "corte_tunel",
-      "cadeira_espelho",
-      "tijolo"
-    ],
     "theme": "hans",
     "fonts": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Hanken+Grotesk:wght@400;700&display=swap",
     "servicos_titulo": "Quanto custa e quanto tempo leva",
     "sobre_titulo": "Barba Premium, em 45 minutos",
-    "final": "Agora é só escolher o horário."
+    "final": "Agora é só escolher o horário.",
+    "secoes": [
+      "hero",
+      "servicos",
+      "foto",
+      "sobre",
+      "visite",
+      "final"
+    ],
+    "foto": "cadeira_preta"
   },
   {
     "slug": "biel-barber-club",
     "noindex": true,
     "nome": "Biel Barber Club",
-    "iniciais": "BB",
     "bairro": "Monte Santo, Campina Grande",
     "h1": "O lugar ideal para homens de respeito",
     "slogan": "Sua barbearia no Monte Santo. Chame no WhatsApp para marcar.",
@@ -556,7 +558,6 @@
     "meta_cta": "Agende pelo WhatsApp.",
     "contato": "Telefone (83) 99938-1317",
     "nota_servicos": "Consulte valores e horários pelo WhatsApp.",
-    "selo": "",
     "horarios": [
       [
         "Segunda a sábado",
@@ -585,16 +586,19 @@
         "Pergunte pelo WhatsApp como funciona."
       ]
     ],
-    "fotos": [
-      "tijolo",
-      "cadeira_preta",
-      "cadeira_espelho",
-      "corte_tunel"
-    ],
     "theme": "biel",
     "fonts": "https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&family=Unbounded:wght@800&display=swap",
     "servicos_titulo": "Cabelo, barba e barboterapia",
     "sobre_titulo": "Tijolinho na parede, luz azul no teto",
-    "final": "Chame a Biel e marque seu horário."
+    "final": "Chame a Biel e marque seu horário.",
+    "secoes": [
+      "hero",
+      "sobre",
+      "servicos",
+      "foto",
+      "visite",
+      "final"
+    ],
+    "foto": "tijolo"
   }
 ]

@@ -1,0 +1,27 @@
+/* Biel: a parede de tijolinho ocupa a entrada, com a luz azul no alto. */
+:root{--bg:#EAF0FB;--ink:#14204D;--mute:#46517B;--acc:#1B45E0;--on-acc:#fff;--acc2:#A4462F;--star:#A4462F;--line:#BAC8E8;--r:14px;
+ --display:"Unbounded",sans-serif;--body:"Rubik",sans-serif;--demo-bg:#0C1536;--demo-ink:#fff}
+.top{position:relative;z-index:1;background:#14204D;color:#fff}
+.top .btn{background:#fff;color:#14204D}
+.logo{font-size:18px;font-weight:800}
+.hero{--ink:#fff;--mute:#fff;--acc:#fff;--on-acc:#14204D;--acc2:#fff;--star:#CFE7FF;position:relative;color:#fff;padding-top:152px;padding-bottom:104px;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='132' height='84'%3E%3Cpath fill='%23642617' d='M0 0h132v84H0z'/%3E%3Cpath fill='%23883824' d='M2 2h128v38H2zM0 44h64v38H0zM68 44h64v38H68z'/%3E%3Cpath fill='%23914029' d='M2 2h128v5H2zM68 44h64v5H68z'/%3E%3C/svg%3E")}
+.hero::before{content:"";position:absolute;left:var(--lado);right:var(--lado);top:52px;height:12px;border-radius:6px;background:#E4F3FF;box-shadow:0 0 12px 5px #5AA9FF,0 14px 90px 34px rgba(40,110,255,.9)}
+h1{font-size:clamp(34px,6.6vw,88px);font-weight:800;line-height:1.06;letter-spacing:-.045em;overflow-wrap:normal;max-width:13ch}
+h2{font-size:clamp(27px,3.6vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.15;text-wrap:balance}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px}
+.svc h3{font-size:25px;font-weight:800;letter-spacing:-.02em;color:var(--acc)}
+.servicos{padding-top:0}
+.map,.foto img{border-radius:14px}
+@media (max-width:860px){
+ .hero{padding-top:112px;padding-bottom:64px}
+ .hero::before{top:36px}
+ .svc{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:no-preference){
+ /* A luz azul acende com uma única falha, e depois clareia a foto. */
+ .hero::before{animation:acender 1.9s linear both}
+ @keyframes acender{0%,14%{opacity:.16}22%{opacity:.7}40%{opacity:.35}to{opacity:1}}
+ .foto.espera img{animation:clarear 1.6s ease-out both}
+ @keyframes clarear{from{filter:brightness(.45) saturate(.6)}}
+}

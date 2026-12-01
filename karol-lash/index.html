@@ -1,42 +1,92 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
-  <title>Karol Lash | Conceito de site</title>
-  <link rel="stylesheet" href="../beleza-assets/demo.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Karol Lash, extensão de cílios</title>
+<meta name="description" content="Extensão de cílios com Karol Lash, na Vila Gadelha. Marque seu horário pelo Instagram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ambar:#EE9A4D;--castanho:#32160B;--luz:#FFE0BF;--lado:max(24px,calc(50% - 560px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ambar);color:var(--castanho);font:18px/1.6 Anybody,sans-serif;font-stretch:100%}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--castanho);outline-offset:4px}
+.demo{margin:0;padding:9px 16px;text-align:center;font-size:14px;background:var(--luz)}
+.cena{position:relative;margin:0;padding:58px 0 48px;background:var(--castanho);color:var(--luz)}
+.cena img{display:block;width:100%;max-width:1120px;height:auto;aspect-ratio:3.1;object-fit:cover;object-position:50% 43%;margin:auto}
+.cena strong{position:absolute;left:var(--lado);top:13px;font-size:20px}
+figcaption{position:absolute;right:var(--lado);bottom:10px;font-size:14px}
+.texto{display:grid;grid-template-columns:1.7fr 1fr;gap:56px;align-items:end;padding:36px var(--lado) 80px}
+.texto>*{min-width:0}
+h1{font-size:clamp(32px,4.1vw,52px);font-weight:800;font-stretch:120%;line-height:1.04;letter-spacing:-.035em;margin:0;text-wrap:balance}
+.texto p{margin:0 0 20px;font-size:20px}
+.botao{display:inline-block;padding:15px 22px;background:var(--castanho);color:var(--luz);font-weight:700;text-decoration:none}
+.botao:hover{text-decoration:underline}
+.visita{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:32px;background:var(--luz);padding:72px var(--lado)}
+h2{font-size:clamp(28px,3.6vw,46px);font-weight:800;font-stretch:130%;line-height:1.05;letter-spacing:-.03em;margin:0 0 12px}
+.visita p{margin:0}
+footer{padding:24px var(--lado) 40px;font-size:16px}
+@media (max-width:760px){
+ .texto{grid-template-columns:1fr;gap:28px;padding-block:36px 64px}
+ .cena img{aspect-ratio:1.5}
+}
+/* Movimento: só para quem não pediu para reduzir. */
+@media (prefers-reduced-motion:no-preference){
+ .botao{transition:transform .18s,background-color .2s,color .2s}
+ .botao:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *,.espera:not(.anda)::before,.espera:not(.anda)::after,.espera:not(.anda) *::before{animation-play-state:paused!important}
+ /* A imagem abre como um olho. */
+ .cena img{animation:olho 1.8s cubic-bezier(.6,0,.2,1) both}
+ @keyframes olho{from{clip-path:ellipse(62% 5% at 50% 50%)}to{clip-path:ellipse(75% 75% at 50% 50%)}}
+ .visita.espera{overflow-x:clip}
+ .visita.espera h2{animation:entrar .9s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes entrar{from{transform:translateX(-30px)}}
+ @media (min-width:761px){.visita.espera h2{animation-name:alargar}}
+ @keyframes alargar{from{font-stretch:75%}}
+}
+</style>
 </head>
-<body class="reverse" style="--ink:#492c28;--paper:#fff4e9;--wash:#f5e4d8;--line:#c5a399;--shape:1rem 1rem 30% 1rem">
-  <header class="shell"><strong class="brand">Karol Lash</strong><span class="label">Prévia independente</span></header>
-  <main class="shell">
-    <section class="hero" aria-labelledby="titulo">
-      <div class="hero-copy">
-        <p class="place">Lash design em Fortaleza</p>
-        <h1 id="titulo">Cílios e formação em dois caminhos</h1>
-        <p class="intro">Uma proposta para separar o atendimento de extensão de cílios das informações para quem procura um curso.</p>
-        <div class="actions">
-          <a class="button" href="https://www.instagram.com/karollash.designer/">Abrir contato oficial</a>
-          <a class="secondary" href="#destaques">Ver destaques</a>
-        </div>
-      </div>
-      <figure>
-        <div class="photo"><img src="capa.webp" alt="Detalhe de um olho castanho com cílios definidos" width="800" height="1000" fetchpriority="high"></div>
-        <figcaption>Imagem ilustrativa, gerada para esta prévia.</figcaption>
-      </figure>
-    </section>
-    <section id="destaques" class="highlights" aria-labelledby="destaques-titulo">
-      <h2 id="destaques-titulo">Atendimento e formação</h2>
-      <div class="grid">
-        <article class="card"><h3>Para clientes</h3><p>Converse sobre a extensão de cílios e o resultado que você tem em mente.</p></article>
-        <article class="card"><h3>Para alunas</h3><p>Um espaço para apresentar o curso e divulgar as próximas turmas quando confirmadas.</p></article>
-      </div>
-    </section>
-    <section class="contact" aria-labelledby="contato">
-      <h2 id="contato">Vamos conversar?</h2>
-      <a class="button" href="https://www.instagram.com/karollash.designer/">Abrir contato oficial</a>
-    </section>
-  </main>
-  <footer class="shell"><small>Prévia de design sem afiliação com Karol Lash.</small></footer>
+<body>
+<p class="demo">Prévia independente, sem afiliação com Karol Lash. A imagem foi gerada para esta prévia.</p>
+<main>
+ <figure class="cena">
+  <strong>Karol Lash</strong>
+  <img src="capa.webp" alt="Olho castanho com cílios longos, iluminado por uma luz âmbar" width="800" height="1000" fetchpriority="high">
+  <figcaption>Imagem ilustrativa</figcaption>
+ </figure>
+ <section class="texto">
+  <h1>Olhar marcante, cílios perfeitos</h1>
+  <div>
+   <p>Conte para a Karol como você imagina sua extensão de cílios.</p>
+   <a class="botao" href="https://www.instagram.com/karollash.designer/">Conversar pelo Instagram</a>
+  </div>
+ </section>
+ <section class="visita" data-anima>
+  <div><h2>Na Vila Gadelha</h2><p>Ao marcar, peça o endereço completo.</p></div>
+  <a href="tel:+5588992288572">Ligar para (88) 99228-8572</a>
+ </section>
+</main>
+<footer><a href="https://www.instagram.com/karollash.designer/">Ver trabalhos no Instagram</a></footer>
+<script>
+// Cada [data-anima] começa a se mover quando aparece na tela. Sem este script, a página fica completa e parada.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
 </body>
 </html>

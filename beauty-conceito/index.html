@@ -1,1 +1,120 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Conceito de site | Beauty Conceito</title><style>*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}header,main,footer{width:min(1150px,92%);margin:auto}header{display:flex;justify-content:space-between;gap:1rem;align-items:center;border-bottom:1px solid;padding:1rem 0}header strong{font:600 24px Georgia}header span,small{font-size:14px}a{color:inherit}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}.hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,90px);align-items:center;padding:clamp(24px,6vw,90px) 0}.hero img{display:block;width:100%;height:clamp(320px,46vw,600px);object-fit:cover;border-radius:var(--radius)}h1,h2,h3{font-family:Georgia,serif;line-height:1.07;margin:0}h1{font-size:clamp(48px,7vw,104px);letter-spacing:-.06em}h2{font-size:clamp(32px,5vw,64px);letter-spacing:-.04em}h3{font-size:26px}.place{letter-spacing:.09em;text-transform:uppercase;font-size:14px}.button{display:inline-block;background:var(--ink);color:var(--paper);padding:.75rem 1.1rem;border-radius:4px;text-decoration:none;font-weight:650}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin:1.5rem 0 3rem}.grid article{border-top:1px solid;padding:1rem 0}.band{border-top:1px solid;padding:2rem 0 3rem}footer{border-top:1px solid;padding:1rem 0 2rem}@media(max-width:700px){.hero,.grid{grid-template-columns:1fr}.hero img{height:320px}.grid{gap:.5rem}}</style></head><body style="--ink:#512d5c;--paper:#f1e7f7;--radius:120px 4px 120px 4px"><header><strong>Beauty Conceito</strong><span>Conceito independente</span></header><main><section class="hero"><div><p class="place">Aldeota · Fortaleza, CE</p><h1>Encontre o cuidado que você procura</h1><p>Uma proposta com atalhos por tipo de serviço para facilitar a navegação pelo catálogo de beleza e estética.</p><a class="button" href="#destaques">Ver destaques</a></div><figure style="margin:0"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Fotografia ilustrativa de beleza e salão"><figcaption><small>Imagem ilustrativa</small></figcaption></figure></section><section id="destaques"><h2>Explore por categoria</h2><div class="grid"><article><h3>Cabelos</h3><p>Explore opções como mechas, loiros, ruivos e hidratação.</p></article><article><h3>Unhas e olhar</h3><p>Encontre manicure, alongamento, sobrancelhas e cílios.</p></article><article><h3>Estética e maquiagem</h3><p>Consulte os cuidados faciais e corporais e as opções de maquiagem.</p></article></div></section><section class="band"><h2>Canais oficiais</h2><p><a href="https://beautyconceito.com.br/">Ver página do salão</a> · <a href="https://www.instagram.com/beautyconceito/">Instagram</a></p></section></main><footer><small>Prévia de design independente, sem afiliação com o salão. Informações e imagens sujeitas a revisão.</small></footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Beauty Conceito, beleza e estética em Fortaleza</title>
+<meta name="description" content="Beauty Conceito, na Aldeota, em Fortaleza. Cabelos, unhas, estética, sobrancelhas, cílios e maquiagem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--roxo:#4B2E83;--fundo:#382063;--damasco:#FFC999;--claro:#FFF1E4;--lado:max(24px,calc(50% - 560px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--roxo);color:var(--claro);font:18px/1.6 "Familjen Grotesk",sans-serif}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--damasco);outline-offset:4px}
+.demo{margin:0;padding:9px 16px;text-align:center;font-size:14px;background:var(--damasco);color:var(--fundo)}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px var(--lado)}
+header strong{font-size:22px}
+.abertura{padding:24px var(--lado) 40px}
+h1{font-size:clamp(34px,4.4vw,54px);line-height:1.08;letter-spacing:-.025em;margin:0 0 12px;max-width:20ch;text-wrap:balance}
+.abertura p{margin:0;font-size:20px;max-width:44ch}
+.catalogo{border-top:2px solid var(--damasco)}
+details{border-bottom:2px solid var(--damasco)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:11px var(--lado) 15px;cursor:pointer;list-style:none;color:var(--damasco);font-size:clamp(34px,5vw,62px);font-weight:700;line-height:1.06;letter-spacing:-.045em}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline-color:#fff;outline-offset:-5px}
+summary::after{content:"";flex:none;width:.36em;height:.36em;border:solid currentColor;border-width:0 .07em .07em 0;transform:rotate(45deg);margin-top:-.16em}
+details[open] summary::after{transform:rotate(225deg);margin-top:.16em}
+summary:hover,details[open] summary{background:var(--damasco);color:var(--fundo)}
+details[open] summary:focus-visible,summary:hover:focus-visible{outline-color:var(--fundo)}
+.servicos{list-style:none;margin:0;padding:30px var(--lado) 40px;columns:3 220px;column-gap:40px;background:var(--fundo)}
+.servicos li{break-inside:avoid;padding:5px 0}
+.botao{display:inline-block;padding:15px 24px;border-radius:8px;background:var(--damasco);color:var(--fundo);font-weight:700;text-decoration:none}
+.botao:hover{text-decoration:underline}
+.visita{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:32px;padding:84px var(--lado)}
+.visita h2{font-size:clamp(30px,4vw,48px);line-height:1.08;letter-spacing:-.025em;margin:0 0 12px}
+.visita p{margin:0}
+footer{padding:20px var(--lado) 40px;font-size:16px}
+footer a{margin-right:20px}
+@media (max-width:600px){header .botao{display:none}.abertura{padding-top:16px}.visita{padding-block:60px}}
+/* Movimento: só para quem não pediu para reduzir. */
+@media (prefers-reduced-motion:no-preference){
+ .botao{transition:transform .18s,background-color .2s,color .2s}
+ .botao:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *,.espera:not(.anda)::before,.espera:not(.anda)::after,.espera:not(.anda) *::before{animation-play-state:paused!important}
+ /* Uma onda de cor passa pelas categorias, e cada uma abre deslizando. */
+ :root{interpolate-size:allow-keywords}
+ summary{transition:background-color .15s,color .15s}
+ summary::after{transition:transform .3s,margin .3s}
+ details::details-content{height:0;overflow:clip;transition:height .4s cubic-bezier(.3,.8,.2,1),content-visibility .4s allow-discrete}
+ details[open]::details-content{height:auto}
+ .catalogo.espera summary{animation:onda .8s ease-in-out}
+ .catalogo.espera details:nth-child(2) summary{animation-delay:.12s}.catalogo.espera details:nth-child(3) summary{animation-delay:.24s}
+ .catalogo.espera details:nth-child(4) summary{animation-delay:.36s}.catalogo.espera details:nth-child(5) summary{animation-delay:.48s}
+ .catalogo.espera details:nth-child(6) summary{animation-delay:.6s}
+ @keyframes onda{40%,60%{background:#6B45B0}}
+}
+</style>
+</head>
+<body>
+<p class="demo">Prévia independente, sem afiliação com o Beauty Conceito.</p>
+<header><strong>Beauty Conceito</strong><a class="botao" href="https://wa.me/5585996922844">Agendar</a></header>
+<main>
+ <section class="abertura">
+  <h1>O que você quer fazer hoje?</h1>
+  <p>Abra uma categoria e encontre o serviço. Depois, é só chamar no WhatsApp.</p>
+ </section>
+ <section class="catalogo" data-anima aria-label="Serviços">
+  <details>
+   <summary>Cabelos</summary>
+   <ul class="servicos"><li>Corte feminino, masculino e infantil</li><li>Escova e baby liss</li><li>Fitagem</li><li>Penteado</li><li>Hidratação e nutrição</li><li>Cauterização</li><li>Botox capilar</li><li>Coloração completa</li><li>Retoque de raiz</li><li>Ruivo completo</li><li>Blond</li><li>Iluminadas</li></ul>
+  </details>
+  <details>
+   <summary>Unhas</summary>
+   <ul class="servicos"><li>Pé e mão</li><li>Francesinha</li><li>Spa dos pés</li><li>Esmaltação em gel</li><li>Banho de gel</li><li>Alongamento natural</li><li>Alongamento decorado</li><li>Manutenção de alongamento</li><li>Reposição de unha</li></ul>
+  </details>
+  <details>
+   <summary>Rosto</summary>
+   <ul class="servicos"><li>Limpeza de pele</li><li>Revitalização</li><li>Protocolos faciais</li></ul>
+  </details>
+  <details>
+   <summary>Olhar</summary>
+   <ul class="servicos"><li>Design de sobrancelhas</li><li>Henna</li><li>Micropigmentação</li><li>Cílios</li></ul>
+  </details>
+  <details>
+   <summary>Corpo</summary>
+   <ul class="servicos"><li>Massagem</li><li>Drenagem</li><li>Outros procedimentos corporais</li></ul>
+  </details>
+  <details>
+   <summary>Maquiagem</summary>
+   <ul class="servicos"><li>Para eventos</li><li>Para fotos</li><li>Para outras ocasiões</li></ul>
+  </details>
+ </section>
+ <section class="visita">
+  <div><h2>Na Aldeota</h2><p>Rua Eduardo Salgado, 95. Aldeota, Fortaleza.</p></div>
+  <a class="botao" href="https://wa.me/5585996922844">Agendar pelo WhatsApp</a>
+ </section>
+</main>
+<footer><a href="https://beautyconceito.com.br/">Site atual do salão</a><a href="https://www.instagram.com/beautyconceito/">Instagram</a></footer>
+<script>
+// Cada [data-anima] começa a se mover quando aparece na tela. Sem este script, a página fica completa e parada.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
+</body>
+</html>

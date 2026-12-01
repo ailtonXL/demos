@@ -1,1 +1,101 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Conceito de site | Essenza</title><style>*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}header,main,footer{width:min(1150px,92%);margin:auto}header{display:flex;justify-content:space-between;gap:1rem;align-items:center;border-bottom:1px solid;padding:1rem 0}header strong{font:600 24px Georgia}header span,small{font-size:14px}a{color:inherit}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}.hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,90px);align-items:center;padding:clamp(24px,6vw,90px) 0}.hero img{display:block;width:100%;height:clamp(320px,46vw,600px);object-fit:cover;border-radius:var(--radius)}h1,h2,h3{font-family:Georgia,serif;line-height:1.07;margin:0}h1{font-size:clamp(48px,7vw,104px);letter-spacing:-.06em}h2{font-size:clamp(32px,5vw,64px);letter-spacing:-.04em}h3{font-size:26px}.place{letter-spacing:.09em;text-transform:uppercase;font-size:14px}.button{display:inline-block;background:var(--ink);color:var(--paper);padding:.75rem 1.1rem;border-radius:4px;text-decoration:none;font-weight:650}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin:1.5rem 0 3rem}.grid article{border-top:1px solid;padding:1rem 0}.band{border-top:1px solid;padding:2rem 0 3rem}footer{border-top:1px solid;padding:1rem 0 2rem}@media(max-width:700px){.hero,.grid{grid-template-columns:1fr}.hero img{height:320px}.grid{gap:.5rem}}</style></head><body style="--ink:#573a25;--paper:#f9eddb;--radius:4px 120px 4px 4px"><header><strong>Essenza</strong><span>Conceito independente</span></header><main><section class="hero"><div><p class="place">Aldeota · Fortaleza, CE</p><h1>Escolha seu cuidado antes da visita</h1><p>Uma proposta que transforma o catálogo visual em texto fácil de ler no celular e dá ao espaço do salão uma seção própria.</p><a class="button" href="#destaques">Ver destaques</a></div><figure style="margin:0"><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Fotografia ilustrativa de beleza e salão"><figcaption><small>Imagem ilustrativa</small></figcaption></figure></section><section id="destaques"><h2>Serviços e espaço</h2><div class="grid"><article><h3>Explore os serviços</h3><p>Consulte o catálogo publicado pelo salão no site oficial.</p></article><article><h3>Conheça o espaço</h3><p>Veja o ambiente nos canais oficiais do Essenza.</p></article><article><h3>Planeje sua visita</h3><p>Rua Eduardo Garcia, 620, Aldeota, Fortaleza.</p></article></div></section><section class="band"><h2>Canais oficiais</h2><p><a href="https://essenzafortaleza.com.br/">Ver página do salão</a> · <a href="https://www.instagram.com/essenzafortaleza/">Instagram</a></p></section></main><footer><small>Prévia de design independente, sem afiliação com o salão. Informações e imagens sujeitas a revisão.</small></footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Essenza, salão de beleza em Fortaleza</title>
+<meta name="description" content="Essenza, salão de beleza na Aldeota, em Fortaleza. Conheça os serviços e ligue para marcar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--rosa:#F7DCE2;--malva:#CDAECB;--malva2:#BD97BB;--ameixa:#432239;--lado:max(24px,calc(50% - 560px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--rosa);color:var(--ameixa);font:500 17px/1.65 "Montserrat Alternates",sans-serif}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--ameixa);outline-offset:4px}
+.demo{margin:0;padding:9px 16px;text-align:center;font-size:13px;background:var(--ameixa);color:#fff}
+header{padding:24px;text-align:center;font-size:23px;font-weight:700}
+.abertura{padding:20px 24px 48px;text-align:center}
+h1{font-size:clamp(42px,7.2vw,92px);line-height:1.02;letter-spacing:-.05em;margin:0 auto 18px;text-wrap:balance}
+.abertura p{margin:0 0 26px;font-size:20px}
+.botao{display:inline-block;padding:15px 26px;border-radius:28px 4px;background:var(--ameixa);color:#fff;font-weight:700;text-decoration:none}
+.botao:hover{text-decoration:underline}
+.petalas{list-style:none;margin:0;padding:0 var(--lado) 88px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.petalas li{display:grid;place-items:center;aspect-ratio:1;padding:15%;text-align:center;font-size:clamp(13px,1.15vw,15px);font-weight:700;line-height:1.25;background:var(--malva);border-radius:100% 0}
+.petalas li:nth-child(even){background:var(--malva2);border-radius:0 100%}
+.visita{background:var(--ameixa);color:#fff;display:grid;grid-template-columns:1fr 1fr}
+.visita :focus-visible{outline-color:#fff}
+.visita>div{padding:80px 40px 80px max(24px,calc(100% - 560px))}
+h2{font-size:clamp(30px,4vw,48px);line-height:1.1;letter-spacing:-.04em;margin:0 0 18px}
+figure{position:relative;margin:0;min-height:430px}
+figure img{position:absolute;width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;left:12px;bottom:12px;padding:3px 9px;background:var(--ameixa);font-size:13px}
+footer{padding:24px;text-align:center;font-size:15px}
+footer a{margin:0 10px}
+@media (max-width:760px){
+ .petalas{grid-template-columns:1fr 1fr;gap:8px;padding-bottom:64px}
+ .petalas li{padding:12%;font-size:clamp(12px,3.5vw,14px)}
+ .petalas li:nth-child(4n+3){background:var(--malva2);border-radius:0 100%}
+ .petalas li:nth-child(4n){background:var(--malva);border-radius:100% 0}
+ .visita{grid-template-columns:1fr}
+ .visita>div{padding:56px 24px}
+ figure{min-height:320px}
+}
+/* Movimento: só para quem não pediu para reduzir. */
+@media (prefers-reduced-motion:no-preference){
+ .botao{transition:transform .18s,background-color .2s,color .2s}
+ .botao:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *,.espera:not(.anda)::before,.espera:not(.anda)::after,.espera:not(.anda) *::before{animation-play-state:paused!important}
+ /* As pétalas se abrem uma por uma. */
+ .petalas.espera li{animation:florir .9s cubic-bezier(.3,1.3,.5,1) both}
+ .petalas.espera li:nth-child(2){animation-delay:0.07s}.petalas.espera li:nth-child(3){animation-delay:0.14s}.petalas.espera li:nth-child(4){animation-delay:0.21s}.petalas.espera li:nth-child(5){animation-delay:0.28s}.petalas.espera li:nth-child(6){animation-delay:0.35s}.petalas.espera li:nth-child(7){animation-delay:0.42s}.petalas.espera li:nth-child(8){animation-delay:0.49s}.petalas.espera li:nth-child(9){animation-delay:0.56s}.petalas.espera li:nth-child(10){animation-delay:0.63s}
+ @keyframes florir{from{transform:rotate(-32deg) scale(.62)}}
+ .visita.espera img{animation:petala 1.2s cubic-bezier(.3,.8,.2,1) both}
+ @keyframes petala{from{clip-path:inset(0 round 60% 0)}to{clip-path:inset(0 round 0 0)}}
+}
+</style>
+</head>
+<body>
+<p class="demo">Prévia independente, sem afiliação com o Essenza. A foto é ilustrativa.</p>
+<header>Essenza</header>
+<main>
+ <section class="abertura">
+  <h1>Já se amou hoje?</h1>
+  <p>Escolha um cuidado e ligue para marcar.</p>
+  <a class="botao" href="tel:+558532442470">Ligar para (85) 3244-2470</a>
+ </section>
+ <ul class="petalas" data-anima aria-label="Serviços">
+  <li>Cabelo</li><li>Manicure</li><li>Podologia</li><li>Porcelana</li><li>Micro&shy;pigmentação</li>
+  <li>Maquiagem</li><li>Depilação</li><li>Banho de lua</li><li>Massagem</li><li>Design de<br>sobrancelhas</li>
+ </ul>
+ <section class="visita" data-anima>
+  <div>
+   <h2>Na Aldeota</h2>
+   <p>Rua Eduardo Garcia, 620. Fortaleza.</p>
+   <a href="tel:+558532442470">Ligar para (85) 3244-2470</a>
+  </div>
+  <figure><img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Foto ilustrativa de uma cadeira de salão" loading="lazy"><figcaption>Foto ilustrativa</figcaption></figure>
+ </section>
+</main>
+<footer><a href="https://essenzafortaleza.com.br/">Site atual do salão</a><a href="https://www.instagram.com/essenzafortaleza/">Instagram</a></footer>
+<script>
+// Cada [data-anima] começa a se mover quando aparece na tela. Sem este script, a página fica completa e parada.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
+</body>
+</html>

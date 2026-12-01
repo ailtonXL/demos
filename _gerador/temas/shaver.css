@@ -1,0 +1,35 @@
+/* Shaver: o poste de barbeiro deitado atravessa a página. */
+:root{--bg:#F1F4F7;--ink:#13223F;--mute:#4A5872;--acc:#C91F36;--on-acc:#fff;--acc2:#1D4E89;--star:#C91F36;--line:#C3CFDC;--r:999px;
+ --display:"Bricolage Grotesque",sans-serif;--body:"Figtree",sans-serif;--demo-bg:#13223F;--demo-ink:#F1F4F7}
+.hero{position:relative;padding-top:36px;padding-bottom:148px}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:84px;border-block:6px solid var(--ink);
+ background:repeating-linear-gradient(-45deg,var(--acc) 0 14px,#fff 14px 28px,var(--acc2) 28px 42px,#fff 42px 56px) 0 0/79.2px 100%}
+h1{font-size:clamp(44px,7.2vw,92px);font-weight:800;line-height:.98;letter-spacing:-.035em;max-width:16ch;text-wrap:balance}
+h2{font-weight:800;letter-spacing:-.02em}
+.about{background:var(--ink);color:#fff}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:32px 72px}
+.svc h3{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.foto{max-width:none;margin:0}
+.foto img{aspect-ratio:21/8}
+.map{border-radius:28px}
+@media (max-width:860px){
+ .hero{padding-top:32px;padding-bottom:124px}
+ .hero::after{height:60px}
+ .svc{grid-template-columns:1fr;gap:24px}
+ .foto img{aspect-ratio:4/3}
+}
+@media (prefers-reduced-motion:no-preference){
+ /* O poste gira, freia e depois acompanha a rolagem. */
+ .hero::after{animation:poste 4.8s cubic-bezier(.15,.6,.25,1)}
+ @keyframes poste{from{background-position:-950.4px 0}}
+ @keyframes rolar{from{background-position:0 0}to{background-position:475.2px 0}}
+ @supports (animation-timeline:scroll()){
+  .hero::after{animation:poste 4.8s cubic-bezier(.15,.6,.25,1),rolar linear both;animation-timeline:auto,scroll();animation-range:normal,0 100vh;animation-composition:replace,add}
+  .foto img{animation:passear linear both;animation-timeline:view()}
+ }
+ @keyframes passear{from{object-position:50% 15%}to{object-position:50% 85%}}
+ .servicos.espera{overflow-x:clip}
+ .servicos.espera .svc li{animation:diagonal .8s cubic-bezier(.2,.8,.2,1) both}
+ .servicos.espera .svc li:nth-child(even){animation-delay:.12s}
+ @keyframes diagonal{from{transform:translate(-26px,26px)}}
+}

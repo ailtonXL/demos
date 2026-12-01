@@ -1,0 +1,13 @@
+<svg viewBox="0 0 520 580" role="img" aria-label="Ilustração de uma caneca de café da G&amp;G">
+ <g class="fumaca" fill="none" stroke="#241611" stroke-width="15" stroke-linecap="round">
+  <path d="M145 150c-34-40 34-62 0-108"/>
+  <path d="M230 150c-42-50 42-78 0-136"/>
+  <path d="M315 150c-34-40 34-62 0-108"/>
+ </g>
+ <ellipse cx="235" cy="532" rx="218" ry="32" fill="#C98A20"/>
+ <path d="M388 268h34c72 0 72 146 0 146h-44" fill="none" stroke="#FFF6E2" stroke-width="36"/>
+ <path d="M68 212h328v186q0 128-120 128h-88q-120 0-120-128z" fill="#FFF6E2"/>
+ <ellipse cx="232" cy="212" rx="164" ry="36" fill="#E3C793"/>
+ <ellipse cx="232" cy="217" rx="144" ry="26" fill="#4B2716"/>
+ <text x="232" y="430" text-anchor="middle" fill="#241611" style="font:900 128px Archivo,sans-serif;font-stretch:72%">G&amp;G</text>
+</svg>

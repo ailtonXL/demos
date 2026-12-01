@@ -1,0 +1,33 @@
+/* Manaíra: a página é a fachada, com um toldo de ponta a ponta. */
+:root{--bg:#E2F5EE;--ink:#06403F;--mute:#2F6260;--acc:#C0351A;--on-acc:#fff;--acc2:#0B6F6A;--star:#C0351A;--line:#9FD0C2;--r:999px;
+ --display:"Shrikhand",serif;--body:"Karla",sans-serif;--demo-bg:#06403F;--demo-ink:#E2F5EE}
+.stars{display:none}
+.logo{font-weight:400;font-size:25px}
+.hero{position:relative;padding-top:156px;padding-bottom:72px}
+.hero::before{content:"";position:absolute;inset:0 0 auto;height:114px;
+ background:repeating-linear-gradient(90deg,var(--acc) 0 60px,#fff 60px 120px);
+ -webkit-mask:linear-gradient(#000 0 0) 0 0/100% 84px no-repeat,radial-gradient(circle 30px at 30px 84px,#000 98%,transparent) 0 0/60px 100% repeat-x;
+ mask:linear-gradient(#000 0 0) 0 0/100% 84px no-repeat,radial-gradient(circle 30px at 30px 84px,#000 98%,transparent) 0 0/60px 100% repeat-x}
+h1{font-size:clamp(52px,8.6vw,112px);font-weight:400;line-height:1.02;max-width:14ch;text-wrap:balance}
+h2{font-weight:400}
+.servicos{padding-top:32px}
+.svc{display:flex;flex-wrap:wrap;gap:36px 72px}
+.svc li{flex:1 1 400px}
+.svc h3{font-size:clamp(38px,5vw,58px);color:var(--acc);line-height:1.05}
+.about{background:var(--acc2);color:#fff}
+.map{border-radius:22px}
+@media (max-width:860px){
+ .hero{padding-top:148px;padding-bottom:56px}
+ .svc{gap:26px}
+ .svc li{flex-basis:100%}
+}
+@media (prefers-reduced-motion:no-preference){
+ /* O toldo desenrola, e o mar passa na borda do bloco verde. */
+ .hero::before{transform-origin:50% 0;animation:toldo 1.2s cubic-bezier(.3,.8,.3,1) backwards,brisa 1.6s 1.2s ease-in-out 2}
+ @keyframes toldo{from{transform:translateY(-100%);clip-path:inset(100% 0 0 0)}to{transform:translateY(0);clip-path:inset(0)}}
+ @keyframes brisa{50%{transform:scaleY(1.07)}}
+ .about{position:relative}
+ .about.espera::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:26px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='26'%3E%3Cpath fill='%230B6F6A' d='M0 13Q60-11 120 13T240 13V26H0Z'/%3E%3C/svg%3E") 0 100%/240px 26px repeat-x;animation:mar 4.5s cubic-bezier(.2,.5,.3,1) both}
+ @keyframes mar{to{background-position:480px 100%}}
+}

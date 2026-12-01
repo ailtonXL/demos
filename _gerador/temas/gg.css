@@ -1,0 +1,32 @@
+/* G&G: o café da casa vira uma caneca grande. */
+:root{--bg:#F2B33D;--ink:#241611;--mute:#4A3022;--acc:#241611;--on-acc:#F9D58F;--acc2:#7A2F12;--star:#241611;--line:#B97F1D;--r:10px;
+ --display:"Archivo",sans-serif;--body:"Archivo",sans-serif;--demo-bg:#241611;--demo-ink:#F2B33D}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:24px;padding-bottom:72px}
+h1{font-size:clamp(58px,9vw,128px);font-weight:900;font-stretch:72%;line-height:1;letter-spacing:-.025em}
+h2{font-size:clamp(38px,5.4vw,66px);font-weight:900;font-stretch:72%;line-height:.96;letter-spacing:-.02em}
+.logo{font-weight:900;font-stretch:80%}
+.arte svg{display:block;width:100%;height:auto}
+.servicos{background:#FFF6E2}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 48px}
+.svc h3{font-size:34px;font-weight:900;font-stretch:72%;line-height:1}
+.about{background:var(--ink);color:#F9D58F}
+.map{border-radius:14px}
+@media (max-width:860px){
+ .hero{grid-template-columns:1fr;gap:16px}
+ .arte{max-width:300px}
+ .svc{grid-template-columns:1fr;gap:26px}
+}
+@media (prefers-reduced-motion:no-preference){
+ /* A fumaça sobe e balança. Passar o mouse na caneca repete o balanço. */
+ .fumaca path{transform-box:fill-box;transform-origin:50% 100%;stroke-dasharray:170 170;animation:subir 1.3s ease-out both,balancar 1.7s 1s ease-in-out 2}
+ .fumaca path:nth-child(2){animation-delay:.2s,1.2s}
+ .fumaca path:nth-child(3){animation-delay:.4s,1.4s}
+ @keyframes subir{from{stroke-dashoffset:171}}
+ @keyframes balancar{30%{transform:skewX(9deg) scaleY(1.05)}70%{transform:skewX(-9deg) scaleY(.96)}}
+ @media (hover:hover){.arte:hover .fumaca path{animation-name:subir,balancar-mais;animation-delay:0s}}
+ @keyframes balancar-mais{30%{transform:skewX(-9deg) scaleY(1.05)}70%{transform:skewX(9deg) scaleY(.96)}}
+ /* O café sobe e assenta no começo da parte escura. */
+ .about{position:relative}
+ .about.espera::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:54px;background:var(--ink);border-radius:50% 50% 0 0/100% 100% 0 0;transform-origin:50% 100%;animation:assentar 1.8s cubic-bezier(.3,.7,.2,1) both}
+ @keyframes assentar{45%{transform:scaleY(.18)}70%{transform:scaleY(.4)}to{transform:scaleY(0)}}
+}

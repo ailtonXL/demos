@@ -1,0 +1,42 @@
+/* Hans: no computador, a tabela de preços divide a entrada com o título. */
+:root{--bg:#D5DADD;--ink:#191C20;--mute:#464D54;--acc:#191C20;--on-acc:#fff;--acc2:#3D5A73;--star:#191C20;--line:#A9B1B7;--r:0;
+ --display:"Bodoni Moda",serif;--body:"Hanken Grotesk",sans-serif;--demo-bg:#191C20;--demo-ink:#fff}
+.stars{display:none}
+.logo{font-size:25px;font-weight:600}
+main{display:grid;grid-template-columns:1fr 1fr}
+main>*{grid-column:1/-1;min-width:0}
+.hero{grid-column:1;align-self:center;padding:56px 56px 72px max(24px,calc(100% - 536px))}
+.servicos{grid-column:2;background:#fff;padding:56px max(24px,calc(100% - 536px)) 48px 56px}
+.servicos .wrap{padding:0}
+h1{font-size:clamp(44px,5.2vw,78px);font-weight:600;line-height:1.02;letter-spacing:-.03em;overflow-wrap:normal;text-wrap:balance}
+h2{font-weight:600;font-variation-settings:"opsz" 24}
+.servicos h2{font-size:34px;margin-bottom:16px}
+.svc li{display:grid;grid-template-columns:1fr auto;gap:0 24px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:24px;font-weight:600;font-variation-settings:"opsz" 11;line-height:1.15}
+.svc p{grid-row:2;margin:2px 0 0;font-size:16px}
+.preco{font:700 23px/1.1 var(--body);font-variant-numeric:tabular-nums;white-space:nowrap}
+.foto{max-width:none;margin:0}
+.foto img{aspect-ratio:21/9;filter:grayscale(1)}
+.about{background:var(--ink);color:#fff}
+@media (max-width:860px){
+ main{grid-template-columns:minmax(0,1fr)}
+ .hero,.servicos{grid-column:1}
+ .hero{padding:24px 24px 48px}
+ .servicos{padding:48px 24px}
+ .foto img{aspect-ratio:4/3}
+}
+@media (prefers-reduced-motion:no-preference){
+ /* As linhas da tabela são traçadas, como um corte de navalha. */
+ .servicos.espera .svc li{border-bottom-color:transparent;background:linear-gradient(var(--line) 0 0) 0 100%/100% 1px no-repeat border-box;animation:tracar .9s cubic-bezier(.6,0,.2,1) both}
+ .servicos.espera .svc li:nth-child(2){animation-delay:.12s}
+ .servicos.espera .svc li:nth-child(3){animation-delay:.24s}
+ .servicos.espera .svc li:nth-child(4){animation-delay:.36s}
+ .servicos.espera .svc li:nth-child(5){animation-delay:.48s}
+ .servicos.espera .svc li:nth-child(n+6){animation-delay:.6s}
+ @keyframes tracar{from{background-size:0 1px}}
+ .foto{overflow:hidden}
+ @supports (animation-timeline:view()){
+  .foto img{animation:aproximar linear both;animation-timeline:view()}
+ }
+ @keyframes aproximar{from{transform:scale(1.14)}}
+}

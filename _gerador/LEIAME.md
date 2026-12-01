@@ -8,5 +8,11 @@
 - Para não mexer nos demos antigos, gere só os novos: `python gerar.py slug1 slug2`.
 - Serviços podem ter um terceiro item, o preço. Use só valores públicos e informe a fonte e a data em `nota_servicos`. Hoje, só o tema `hans` tem estilo para o preço.
 - Modelos: `barbearia` (padrão), `ortodontia`, `odonto` e `implante`. Escolha com o campo `modelo` em `leads.json`.
-- Campos opcionais: `h1`, `cta`, `cta_link`, `wa_link`, `sem_whatsapp`, `unidade1`, `unidade2`, `registro` e `noindex`. Use `noindex: true` em todo demo novo.
+- Barbearias: cada tema tem um CSS em `temas/<theme>.css` e uma ideia visual própria. Crie um tema para cada cliente, sem copiar outro.
+- `secoes` define a ordem dos blocos: `hero`, `servicos`, `sobre`, `foto`, `visite` (ou `unidades`, para duas unidades) e `final`. `foto` usa uma imagem de `IMG`, em `gerar.py`; `arte` usa um SVG da pasta `temas`.
+- Desenhos com `<use>`: o CSS da página não alcança as cópias por seletores como `.pai .filho`. Use propriedades herdadas ou variáveis CSS.
+- Animações: cada demo tem uma ideia própria. Nas barbearias, ela fica no fim do CSS do tema; nos dentistas, no modelo. Coloque tudo dentro de `@media (prefers-reduced-motion:no-preference)`, sem loop infinito e sem esconder textos.
+- Para animar só quando a seção aparecer, use `data-anima` no HTML e comece o seletor por `.espera` (exemplo: `.servicos.espera li`). `movimento.html` cuida do resto. Sem JavaScript, a seção aparece parada e completa.
+- Salões, nail e lash não usam o gerador. Edite o `index.html` de cada demo, que já traz uma cópia do script de `movimento.html`.
+- Campos opcionais: `h1`, `cta`, `cta_link`, `wa_link`, `sem_whatsapp`, `unidade1`, `unidade2`, `arte`, `foto`, `registro` e `noindex`. Use `noindex: true` em todo demo novo.
 - Dentistas: sem fotos de pacientes, depoimentos ou promessa de resultado. Confirme nome e CRO antes de publicar o site do cliente.

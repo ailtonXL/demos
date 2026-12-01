@@ -1,42 +1,196 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
-  <title>Julyana Santos Nail Designer | Conceito de site</title>
-  <link rel="stylesheet" href="../beleza-assets/demo.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Julyana Santos Nail Designer, em Fortaleza</title>
+<meta name="description" content="Monte uma ideia de unhas e converse com a nail designer Julyana Santos, em Fortaleza.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chango&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+<style>
+@property --cor1{syntax:'<color>';inherits:true;initial-value:#C79EEB}
+@property --cor2{syntax:'<color>';inherits:true;initial-value:#541766}
+:root{--lilas:#CDAEEB;--uva:#3F0F49;--claro:#F8F0FD;--lado:max(24px,calc(50% - 560px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--lilas);color:var(--uva);font:18px/1.55 Outfit,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--uva);outline-offset:4px}
+.demo{margin:0;padding:9px 16px;text-align:center;font-size:14px;background:var(--uva);color:#fff}
+header{padding:18px var(--lado) 10px;font-size:20px;font-weight:700}
+h1,h2{font-family:Chango,sans-serif;font-weight:400;margin:0}
+h1{font-size:clamp(38px,6.2vw,80px);line-height:1;padding:0 var(--lado) 24px;text-wrap:balance}
+.estudio{display:grid;grid-template-columns:1.2fr 1fr;background:var(--claro)}
+.estudio>*{min-width:0}
+.unhas{display:block;width:100%;align-self:center;padding:32px 24px 32px max(24px,calc(100% - 560px))}
+.base{fill:var(--cor1)}
+.detalhe{fill:var(--cor2)}
+.ondas{display:var(--ondas)}
+.ponta{display:var(--ponta)}
+.estudio{--ondas:none;--ponta:none}
+.estudio[data-desenho="ondas"]{--ondas:inline}
+.estudio[data-desenho="francesinha"]{--ponta:inline}
+.contorno{fill:none;stroke:var(--uva);stroke-width:5}
+.controles{padding:28px max(24px,calc(100% - 560px)) 32px 40px}
+fieldset{border:0;margin:0 0 16px;padding:0}
+legend{padding:0;margin-bottom:8px;font-weight:700}
+.cores,.desenhos{display:flex;flex-wrap:wrap;gap:8px}
+label{position:relative;cursor:pointer}
+input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+label span{display:flex;align-items:center;gap:8px;padding:8px 13px;border-radius:99px;background:#fff}
+label i{width:20px;height:26px;border-radius:50% 50% 42% 42%;background:var(--c);box-shadow:0 0 0 1px var(--uva)}
+input:checked+span{background:var(--uva);color:#fff}
+input:checked+span i{box-shadow:0 0 0 2px #fff}
+input:focus-visible+span{outline:3px solid var(--uva);outline-offset:3px}
+.mensagem{margin:0 0 16px;min-height:56px}
+.botao{display:inline-block;padding:15px 24px;border-radius:99px;background:var(--uva);color:#fff;font-weight:700;text-decoration:none}
+.botao:hover{text-decoration:underline}
+.trabalhos{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:80px var(--lado)}
+h2{font-size:clamp(30px,4.2vw,52px);line-height:1.08;margin-bottom:20px}
+.trabalhos p a{margin-right:20px;font-weight:700}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:24px}
+figcaption{font-size:15px;margin-top:8px}
+footer{padding:20px var(--lado) 40px;font-size:16px}
+@media (max-width:760px){
+ .estudio,.trabalhos{grid-template-columns:1fr}
+ .unhas{padding:24px 24px 0}
+ .controles{padding:24px 24px 40px}
+ .mensagem{min-height:84px}
+ .trabalhos{gap:32px;padding-block:60px}
+}
+/* Movimento: só para quem não pediu para reduzir. */
+@media (prefers-reduced-motion:no-preference){
+ .botao{transition:transform .18s,background-color .2s,color .2s}
+ .botao:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *,.espera:not(.anda)::before,.espera:not(.anda)::after,.espera:not(.anda) *::before{animation-play-state:paused!important}
+ /* As unhas chegam uma a uma, trocam de cor aos poucos e pulam com o desenho novo. */
+ .estudio{transition:--cor1 .45s,--cor2 .45s}
+ .unhas{overflow:visible}
+ .unhas>use{animation:chegar .8s cubic-bezier(.3,1.4,.5,1) both}
+ .unhas>use:nth-of-type(2){animation-delay:.08s}.unhas>use:nth-of-type(3){animation-delay:.16s}
+ .unhas>use:nth-of-type(4){animation-delay:.24s}.unhas>use:nth-of-type(5){animation-delay:.32s}
+ @keyframes chegar{from{translate:0 34px}}
+ label span{transition:background-color .2s,color .2s,transform .15s}
+ label:active span{transform:scale(.95)}
+ .trabalhos figure{overflow:hidden}
+ .trabalhos.espera img{animation:girar 1.1s cubic-bezier(.3,1.2,.5,1) both}
+ @keyframes girar{from{transform:rotate(-3deg) scale(.95)}}
+}
+</style>
 </head>
-<body class="reverse" style="--ink:#43224f;--paper:#f9effb;--wash:#efdef2;--line:#c6abcd;--shape:1rem 28% 1rem 28%">
-  <header class="shell"><strong class="brand">Julyana Santos Nail Designer</strong><span class="label">Prévia independente</span></header>
-  <main class="shell">
-    <section class="hero" aria-labelledby="titulo">
-      <div class="hero-copy">
-        <p class="place">Nail design em Fortaleza</p>
-        <h1 id="titulo">Do vídeo à próxima ideia de unhas</h1>
-        <p class="intro">Um portfólio para reunir os trabalhos divulgados no Instagram e TikTok, com um caminho direto para conversar sobre seu próximo atendimento.</p>
-        <div class="actions">
-          <a class="button" href="https://linktr.ee/julyanasantosnaildesigner">Abrir contato oficial</a>
-          <a class="secondary" href="#destaques">Ver destaques</a>
-        </div>
-      </div>
-      <figure>
-        <div class="photo"><img src="capa.webp" alt="Mãos com nail art em lilás e ameixa" width="800" height="1000" fetchpriority="high"></div>
-        <figcaption>Imagem ilustrativa, gerada para esta prévia.</figcaption>
-      </figure>
-    </section>
-    <section id="destaques" class="highlights" aria-labelledby="destaques-titulo">
-      <h2 id="destaques-titulo">Portfólio e agenda</h2>
-      <div class="grid">
-        <article class="card"><h3>Trabalhos em destaque</h3><p>Área para selecionar os trabalhos e vídeos da Julyana.</p></article>
-        <article class="card"><h3>Converse com o estúdio</h3><p>Use os canais oficiais para combinar o atendimento.</p></article>
-      </div>
-    </section>
-    <section class="contact" aria-labelledby="contato">
-      <h2 id="contato">Vamos conversar?</h2>
-      <a class="button" href="https://linktr.ee/julyanasantosnaildesigner">Abrir contato oficial</a>
-    </section>
-  </main>
-  <footer class="shell"><small>Prévia de design sem afiliação com Julyana Santos Nail Designer.</small></footer>
+<body>
+<p class="demo">Prévia independente, sem afiliação com Julyana Santos. A foto foi gerada para esta prévia.</p>
+<header>Julyana Santos Nail Designer</header>
+<main>
+ <h1>Monte suas unhas</h1>
+ <section class="estudio" id="estudio" data-desenho="ondas" style="--cor1:#C79EEB;--cor2:#541766">
+  <svg class="unhas" viewBox="0 0 640 330" role="img" aria-label="Desenho de cinco unhas com as cores e o estilo escolhidos">
+   <defs>
+    <path id="forma" d="M8 70Q8 8 54 8T100 70V140Q97 216 54 224 11 216 8 140Z"/>
+    <clipPath id="recorte"><use href="#forma"/></clipPath>
+    <g id="unha">
+     <g clip-path="url(#recorte)">
+      <path class="base" d="M0 0H108V240H0Z"/>
+      <path class="detalhe ondas" d="M108 40C54 64 112 132 50 158S36 232 0 244V196C20 180 8 146 46 120S64 52 108 0Z"/>
+      <path class="detalhe ponta" d="M0 150Q54 206 108 150V240H0Z"/>
+     </g>
+     <use href="#forma" class="contorno"/>
+    </g>
+   </defs>
+   <use href="#unha" transform="translate(6 98) scale(.94)"/>
+   <use href="#unha" transform="translate(130 42)"/>
+   <use href="#unha" transform="translate(262 18) scale(1.06)"/>
+   <use href="#unha" transform="translate(400 42)"/>
+   <use href="#unha" transform="translate(532 118) scale(.88)"/>
+  </svg>
+  <form class="controles" id="controles">
+   <fieldset>
+    <legend>Desenho</legend>
+    <div class="desenhos">
+     <label><input type="radio" name="desenho" value="ondas" checked><span>Ondas</span></label>
+     <label><input type="radio" name="desenho" value="francesinha"><span>Francesinha</span></label>
+     <label><input type="radio" name="desenho" value="lisas"><span>Lisas</span></label>
+    </div>
+   </fieldset>
+   <fieldset>
+    <legend>Cor da unha</legend>
+    <div class="cores">
+     <label><input type="radio" name="cor1" value="lilás" data-c="#C79EEB" checked><span><i style="--c:#C79EEB"></i>Lilás</span></label>
+     <label><input type="radio" name="cor1" value="rosa" data-c="#F58AB4"><span><i style="--c:#F58AB4"></i>Rosa</span></label>
+     <label><input type="radio" name="cor1" value="leite" data-c="#FFF4EC"><span><i style="--c:#FFF4EC"></i>Leite</span></label>
+     <label><input type="radio" name="cor1" value="vermelha" data-c="#D3203C"><span><i style="--c:#D3203C"></i>Vermelha</span></label>
+    </div>
+   </fieldset>
+   <fieldset id="segunda">
+    <legend>Cor do desenho</legend>
+    <div class="cores">
+     <label><input type="radio" name="cor2" value="uva" data-c="#541766" checked><span><i style="--c:#541766"></i>Uva</span></label>
+     <label><input type="radio" name="cor2" value="branca" data-c="#FFFFFF"><span><i style="--c:#FFFFFF"></i>Branca</span></label>
+     <label><input type="radio" name="cor2" value="verde" data-c="#2F8F6B"><span><i style="--c:#2F8F6B"></i>Verde</span></label>
+     <label><input type="radio" name="cor2" value="laranja" data-c="#FF8A3D"><span><i style="--c:#FF8A3D"></i>Laranja</span></label>
+    </div>
+   </fieldset>
+   <p class="mensagem" id="mensagem" aria-live="polite">Oi, Julyana! Pensei em unhas na cor lilás, com ondas na cor uva. Você faz?</p>
+   <a class="botao" id="enviar" href="https://wa.me/5585997083839">Abrir no WhatsApp</a>
+  </form>
+ </section>
+ <section class="trabalhos" data-anima>
+  <div>
+   <h2>Quer mais ideias?</h2>
+   <p>Veja os trabalhos e vídeos da Julyana.</p>
+   <p><a href="https://www.instagram.com/studiojulyanasantos">Instagram</a><a href="https://www.tiktok.com/@julyanasantosnail">TikTok</a></p>
+  </div>
+  <figure><img src="capa.webp" alt="Mãos com unhas decoradas em lilás e uva" width="800" height="1000" loading="lazy"><figcaption>Imagem ilustrativa</figcaption></figure>
+ </section>
+</main>
+<footer><a href="https://linktr.ee/julyanasantosnaildesigner">Todos os links da Julyana</a></footer>
+<script>
+(function () {
+  var estudio = document.getElementById('estudio');
+  var form = document.getElementById('controles');
+  function escolha(nome) { return form.querySelector('input[name="' + nome + '"]:checked'); }
+  function atualizar() {
+    var desenho = escolha('desenho').value, cor1 = escolha('cor1'), cor2 = escolha('cor2');
+    estudio.dataset.desenho = desenho;
+    estudio.style.setProperty('--cor1', cor1.dataset.c);
+    estudio.style.setProperty('--cor2', cor2.dataset.c);
+    document.getElementById('segunda').hidden = desenho === 'lisas';
+    var texto = 'Oi, Julyana! Pensei em unhas ' + (desenho === 'lisas' ? 'lisas ' : '') + 'na cor ' + cor1.value;
+    if (desenho === 'ondas') texto += ', com ondas na cor ' + cor2.value;
+    if (desenho === 'francesinha') texto += ', com francesinha na cor ' + cor2.value;
+    texto += '. Você faz?';
+    document.getElementById('mensagem').textContent = texto;
+    document.getElementById('enviar').href = 'https://wa.me/5585997083839?text=' + encodeURIComponent(texto);
+  }
+  var calmo = matchMedia('(prefers-reduced-motion:reduce)');
+  form.addEventListener('change', function (e) {
+    atualizar();
+    if (e.target.name !== 'desenho' || calmo.matches) return;
+    document.querySelectorAll('.unhas > use').forEach(function (unha, i) {
+      if (unha.animate) unha.animate([{ translate: '0 0' }, { translate: '0 -12px' }, { translate: '0 0' }], { duration: 380, delay: i * 50, easing: 'ease-out' });
+    });
+  });
+  atualizar();
+})();
+</script>
+<script>
+// Cada [data-anima] começa a se mover quando aparece na tela. Sem este script, a página fica completa e parada.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
 </body>
 </html>

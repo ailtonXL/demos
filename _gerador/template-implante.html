@@ -65,10 +65,27 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 2
  .hero,.visita{grid-template-columns:1fr;gap:36px}
  .hero{padding-top:16px;padding-bottom:56px}
  fieldset{padding:24px 20px 18px}
- .resposta{padding:20px 20px 36px}
+ .resposta{padding:20px 20px 36px;min-height:300px}
  .mapa iframe{min-height:340px}
 }
 @media (max-width:480px){.top .btn{display:none}}
+/* Movimento: só para quem não pediu para reduzir. */
+@media (prefers-reduced-motion:no-preference){
+ .btn{transition:transform .18s,background-color .2s,color .2s}
+ .btn:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *,.espera:not(.anda)::before,.espera:not(.anda)::after,.espera:not(.anda) *::before{animation-play-state:paused!important}
+ .opcoes span{transition:background-color .2s,color .2s,transform .15s}
+ .opcoes label:active span{transform:scale(.96)}
+ /* Cada peça do desenho entra no lugar quando a opção é escolhida. */
+ .guia[data-cena="um"] .pino{animation:descer .7s cubic-bezier(.3,.8,.3,1) both}
+ .guia[data-cena="um"] .coroa{animation:descer .8s .45s cubic-bezier(.3,1.2,.4,1) both}
+ .guia[data-cena="todos"] .protese{animation:descer .9s .15s cubic-bezier(.3,1.1,.4,1) both}
+ .guia[data-cena="tortos"] .placa{animation:descer .9s .15s cubic-bezier(.3,1.1,.4,1) both}
+ @keyframes descer{from{transform:translateY(-230px)}}
+ .conversa.espera{overflow-x:clip}
+ .conversa.espera h2{animation:chegar .9s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes chegar{from{transform:translateX(-32px)}}
+}
 @media (prefers-reduced-motion:reduce){.cena{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -106,14 +123,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 2
     <g class="cena c-um">
      <g class="dente"><use href="#d" x="20" y="50"/><use href="#d" x="118" y="50"/><use href="#d" x="216" y="50"/><use href="#d" x="412" y="50"/><use href="#d" x="510" y="50"/><use href="#d" x="608" y="50"/></g>
      <path class="osso" d="M0 200Q62 172 111 200T209 200T307 200T405 200T503 200T601 200T720 200V370H0Z"/>
-     <use href="#pino" x="356" y="206"/>
+     <use class="pino" href="#pino" x="356" y="206"/>
      <rect class="coroa" x="314" y="50" width="84" height="156" rx="32"/>
     </g>
     <g class="cena c-todos">
      <path class="osso" d="M0 232Q360 212 720 232V370H0Z"/>
      <use href="#pino" x="110" y="214"/><use href="#pino" x="274" y="214"/><use href="#pino" x="446" y="214"/><use href="#pino" x="610" y="214"/>
-     <g class="dente"><use href="#d" x="20" y="34"/><use href="#d" x="118" y="34"/><use href="#d" x="216" y="34"/><use href="#d" x="314" y="34"/><use href="#d" x="412" y="34"/><use href="#d" x="510" y="34"/><use href="#d" x="608" y="34"/></g>
-     <rect class="base" x="12" y="158" width="696" height="62" rx="30"/>
+     <g class="protese"><g class="dente"><use href="#d" x="20" y="34"/><use href="#d" x="118" y="34"/><use href="#d" x="216" y="34"/><use href="#d" x="314" y="34"/><use href="#d" x="412" y="34"/><use href="#d" x="510" y="34"/><use href="#d" x="608" y="34"/></g>
+     <rect class="base" x="12" y="158" width="696" height="62" rx="30"/></g>
     </g>
     <g class="cena c-tortos">
      <g class="dente">
@@ -132,7 +149,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 2
 </header>
 
 <main>
- <section class="conversa">
+ <section class="conversa" data-anima>
   <div class="wrap">
    <h2>{{SOBRE_TITULO}}</h2>
    <p>{{SOBRE}}</p>
@@ -182,5 +199,5 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 2
   });
 })();
 </script>
-</body>
+{{MOVIMENTO}}</body>
 </html>

@@ -22,7 +22,7 @@ a{color:inherit}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:22px;padding-bottom:22px}
 .logo{font:800 21px/1.2 "Red Hat Display",sans-serif;text-decoration:none}
 h1,h2,h3{font-family:"Red Hat Display",sans-serif;text-wrap:balance}
-h1{font-size:clamp(46px,7.6vw,96px);font-weight:800;line-height:.98;letter-spacing:-.035em;margin:40px 0 24px;max-width:11ch}
+h1{font-size:clamp(46px,6.6vw,84px);font-weight:800;line-height:.98;letter-spacing:-.035em;margin:12px 0 18px;max-width:11ch}
 h2{font-size:clamp(30px,4vw,46px);font-weight:800;line-height:1.1;letter-spacing:-.02em;margin:0 0 36px;max-width:20ch}
 .lead{font-size:clamp(19px,2.1vw,23px);line-height:1.5;max-width:38ch;margin:0 0 30px}
 .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
@@ -31,9 +31,12 @@ h2{font-size:clamp(30px,4vw,46px);font-weight:800;line-height:1.1;letter-spacing
 .btn.azul{background:var(--azul);color:#fff}
 .btn.azul:hover{background:var(--tinta)}
 .nota{margin:0;font-size:16px}
-.arcada{display:block;width:100%;max-width:1200px;margin:52px auto -12px}
-.dente{fill:#fff;transform-box:fill-box;transform-origin:center;animation:alinhar 1.8s .5s cubic-bezier(.3,.8,.3,1) both}
-@keyframes alinhar{from{transform:translateY(var(--y)) rotate(var(--r))}}
+.alinhar{display:grid;gap:10px;max-width:420px;margin-top:36px}
+.alinhar label{font-weight:600}
+.alinhar input{width:100%;height:32px;margin:0;accent-color:var(--elastico);cursor:grab}
+.alinhar input:focus-visible{outline-color:#fff}
+.arcada{display:block;width:100%;max-width:1200px;margin:20px auto -12px}
+.dente{fill:#fff;transform-box:fill-box;transform-origin:center;transform:translateY(calc(var(--y)*var(--torto,1))) rotate(calc(var(--r)*var(--torto,1)))}
 .braquete{fill:var(--elastico)}
 .fio{stroke:var(--tinta);stroke-width:5;fill:none}
 section{padding:92px 0}
@@ -60,7 +63,19 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 2
  .mapa iframe{min-height:340px}
 }
 @media (max-width:480px){.top .btn{display:none}}
-@media (prefers-reduced-motion:reduce){.dente{animation:none}html{scroll-behavior:auto}}
+/* Movimento: só para quem não pediu para reduzir. */
+@media (prefers-reduced-motion:no-preference){
+ .btn{transition:transform .18s,background-color .2s,color .2s}
+ .btn:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *,.espera:not(.anda)::before,.espera:not(.anda)::after,.espera:not(.anda) *::before{animation-play-state:paused!important}
+ .dente{transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+ .trat li{position:relative}
+ .trat.espera li::before{content:"";position:absolute;left:0;right:0;top:-2px;height:2px;background:var(--elastico);transform-origin:0 50%;animation:esticar 1s cubic-bezier(.5,0,.2,1) both}
+ .trat.espera li:nth-child(2)::before{animation-delay:.15s}
+ .trat.espera li:nth-child(n+3)::before{animation-delay:.3s}
+ @keyframes esticar{from{transform:scaleX(0)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -77,8 +92,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 2
    <a class="btn" href="https://wa.me/message/3ZULVBLSBJLWN1" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
    <p class="nota">Nota 5,0 no Google, com 62 avaliações</p>
   </div>
+  <div class="alinhar">
+   <label for="alinhar">Arraste para alinhar o desenho</label>
+   <input id="alinhar" type="range" min="0" max="100" value="20">
+  </div>
  </div>
- <svg class="arcada" viewBox="0 0 1200 250" role="img" aria-label="Ilustração de dentes alinhados por um aparelho">
+ <svg class="arcada" id="arcada" style="--torto:.8" viewBox="0 0 1200 250" role="img" aria-label="Desenho de dentes com aparelho, que se alinham com o controle">
   <g>
    <rect class="dente" style="--y:26px;--r:-9deg" x="44" y="40" width="128" height="200" rx="46"/>
    <rect class="dente" style="--y:-22px;--r:7deg" x="184" y="40" width="128" height="200" rx="46"/>
@@ -103,7 +122,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 2
  <section>
   <div class="wrap">
    <h2>Conheça os tratamentos</h2>
-   <ul class="trat">
+   <ul class="trat" data-anima>
     <li><h3>Alinhadores invisíveis</h3><p>Placas removíveis e discretas.</p></li>
     <li><h3>Aparelho ortodôntico</h3><p>Bráquetes e fio, com manutenções durante o tratamento.</p></li>
     <li><h3>Aparelho estético</h3><p>Uma opção de aparelho mais discreta.</p></li>
@@ -144,5 +163,47 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 2
 </main>
 
 <footer><div class="wrap"><span>Dr. Josinaldo Filho, Bancários, João Pessoa</span><span>Número do CRO a incluir na versão final</span><span>Telefone (83) 99893-4064</span></div></footer>
+
+<script>
+(function () {
+  var controle = document.getElementById('alinhar');
+  var arcada = document.getElementById('arcada');
+  function mover() { arcada.style.setProperty('--torto', 1 - controle.value / 100); }
+  controle.addEventListener('input', mover);
+  mover();
+  // Mostra uma vez como o controle funciona. Para assim que a pessoa mexe nele.
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  var parar = false, inicio = 0, base = Number(controle.value);
+  ['pointerdown', 'keydown', 'focus', 'input'].forEach(function (e) {
+    controle.addEventListener(e, function () { parar = true; });
+  });
+  function mostrar(agora) {
+    if (parar) return;
+    inicio = inicio || agora;
+    var t = Math.min((agora - inicio) / 2200, 1);
+    controle.value = base + 55 * Math.sin(Math.PI * t);
+    mover();
+    if (t < 1) requestAnimationFrame(mostrar);
+  }
+  setTimeout(function () { requestAnimationFrame(mostrar); }, 600);
+})();
+</script>
+<script>
+// Cada [data-anima] começa a se mover quando aparece na tela. Sem este script, a página fica completa e parada.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
 </body>
 </html>

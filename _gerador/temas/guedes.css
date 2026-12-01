@@ -1,0 +1,33 @@
+/* Guedes: o slogan abre a página e as duas unidades vêm logo depois. */
+:root{--bg:#4B0F1E;--ink:#FBEDE6;--mute:#E3BFB6;--acc:#F4B8A6;--on-acc:#3A0915;--acc2:#FFE3D8;--star:#F4B8A6;--line:#74303F;--r:6px;
+ --display:"Bevan",serif;--body:"Work Sans",sans-serif;--demo-bg:#F4B8A6;--demo-ink:#3A0915}
+.logo{font-weight:400}
+.hero{padding-top:40px;padding-bottom:64px}
+h1{font-size:clamp(42px,9.3vw,112px);font-weight:400;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h2{font-weight:400}
+.unidades{--ink:#3A0915;--mute:#5E2431;--line:#C98472;--acc2:#8A1F36;background:#F4B8A6;color:var(--ink);padding-top:72px}
+.lista-unidades{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.lista-unidades h3{font-family:var(--display);font-weight:400;font-size:clamp(25px,3vw,34px);line-height:1.15;margin:0 0 12px}
+.lista-unidades .map{margin-top:28px;min-height:260px}
+.lista-unidades .map iframe{min-height:260px}
+.svc{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px}
+.svc h3{font-size:28px;font-weight:400;line-height:1.2}
+.foto{max-width:none;margin:0}
+.foto img{aspect-ratio:21/9}
+@media (max-width:860px){
+ .lista-unidades,.svc{grid-template-columns:1fr}
+ .svc{gap:26px}
+ .foto img{aspect-ratio:4/3}
+}
+@media (prefers-reduced-motion:no-preference){
+ /* A capa de barbeiro ondula e assenta. As unidades chegam dos dois lados. */
+ .unidades{position:relative}
+ .unidades.espera{overflow-x:clip}
+ .unidades.espera::before{content:"";position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:40px;transform-origin:50% 100%;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='40'%3E%3Cpath fill='%23F4B8A6' d='M0 20Q80-20 160 20T320 20V40H0Z'/%3E%3C/svg%3E") 0 100%/320px 40px repeat-x;animation:capa 2.6s cubic-bezier(.2,.6,.3,1) both}
+ @keyframes capa{from{background-position:0 100%}to{background-position:640px 100%;transform:scaleY(0)}}
+ .unidades.espera article{animation:da-esquerda 1s cubic-bezier(.2,.8,.2,1) both}
+ .unidades.espera article+article{animation-name:da-direita}
+ @keyframes da-esquerda{from{transform:translateX(-48px)}}
+ @keyframes da-direita{from{transform:translateX(48px)}}
+}

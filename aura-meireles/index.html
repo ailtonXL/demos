@@ -1,1 +1,131 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Conceito de site | Aura Meireles</title><style>*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,sans-serif}header,main,footer{width:min(1150px,92%);margin:auto}header{display:flex;justify-content:space-between;gap:1rem;align-items:center;border-bottom:1px solid;padding:1rem 0}header strong{font:600 24px Georgia}header span,small{font-size:14px}a{color:inherit}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}.hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,90px);align-items:center;padding:clamp(24px,6vw,90px) 0}.hero img{display:block;width:100%;height:clamp(320px,46vw,600px);object-fit:cover;border-radius:var(--radius)}h1,h2,h3{font-family:Georgia,serif;line-height:1.07;margin:0}h1{font-size:clamp(48px,7vw,104px);letter-spacing:-.06em}h2{font-size:clamp(32px,5vw,64px);letter-spacing:-.04em}h3{font-size:26px}.place{letter-spacing:.09em;text-transform:uppercase;font-size:14px}.button{display:inline-block;background:var(--ink);color:var(--paper);padding:.75rem 1.1rem;border-radius:4px;text-decoration:none;font-weight:650}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin:1.5rem 0 3rem}.grid article{border-top:1px solid;padding:1rem 0}.band{border-top:1px solid;padding:2rem 0 3rem}footer{border-top:1px solid;padding:1rem 0 2rem}@media(max-width:700px){.hero,.grid{grid-template-columns:1fr}.hero img{height:320px}.grid{gap:.5rem}}</style></head><body style="--ink:#5b2738;--paper:#fff0ee;--radius:180px 180px 8px 8px"><header><strong>Aura Meireles</strong><span>Conceito independente</span></header><main><section class="hero"><div><p class="place">Meireles · Fortaleza, CE</p><h1>Seu próximo horário começa aqui</h1><p>Uma página que reúne os caminhos que o Aura já usa, com agendamento em destaque e informações da visita no mesmo lugar.</p><a class="button" href="#destaques">Ver destaques</a></div><figure style="margin:0"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Fotografia ilustrativa de beleza e salão"><figcaption><small>Imagem ilustrativa</small></figcaption></figure></section><section id="destaques"><h2>Tudo para sua visita</h2><div class="grid"><article><h3>Agende on-line</h3><p>Consulte a agenda pelo canal que o salão já divulga.</p></article><article><h3>Pacotes e atendimento</h3><p>Encontre os canais do salão para tirar dúvidas sobre os pacotes.</p></article><article><h3>Planeje sua visita</h3><p>Av. Antônio Justa, 3451, loja 3. Terça a sábado, das 9h às 19h.</p></article></div></section><section class="band"><h2>Canais oficiais</h2><p><a href="https://linktr.ee/salaoaura">Ver página do salão</a> · <a href="https://www.instagram.com/aurameirelessalao/">Instagram</a></p></section></main><footer><small>Prévia de design independente, sem afiliação com o salão. Informações e imagens sujeitas a revisão.</small></footer></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Aura Meireles, salão de beleza em Fortaleza</title>
+<meta name="description" content="Aura Meireles, salão de beleza no Meireles, em Fortaleza. Terça a sábado, das 9h às 19h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--sol:#FFD23F;--violeta:#3A1454;--rosa:#FF9DB8;--lado:max(24px,calc(50% - 560px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sol);color:var(--violeta);font:18px/1.55 Gabarito,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--violeta);outline-offset:4px}
+.demo{margin:0;padding:9px 16px;text-align:center;font-size:14px;background:var(--violeta);color:#fff}
+header{padding:22px var(--lado);font-size:24px;font-weight:800}
+h1,h2{font-weight:800;letter-spacing:-.035em;margin:0;text-wrap:balance}
+h1{font-size:clamp(48px,7.6vw,96px);line-height:.96}
+h2{font-size:clamp(32px,4.4vw,54px);line-height:1}
+.abertura{padding:20px var(--lado) 0}
+.chamada{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:28px}
+.botao{display:inline-block;padding:16px 26px;border-radius:999px;background:var(--violeta);color:#fff;font-weight:600;text-decoration:none}
+.botao:hover{text-decoration:underline}
+.semana{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:end}
+.semana li{display:flex;flex-direction:column;justify-content:space-between;padding:34px 10px 20px;border-radius:999px 999px 0 0;text-align:center;line-height:1.25}
+.semana strong{font-size:20px}
+.aberto{height:310px;background:var(--violeta);color:#fff}
+.fechado{height:170px;box-shadow:inset 0 0 0 3px var(--violeta)}
+.hoje.aberto{background:var(--rosa);color:var(--violeta)}
+.hoje strong::after{content:" (hoje)";font-weight:400}
+.visita{background:#fff;padding:84px var(--lado);display:grid;grid-template-columns:1.2fr 1fr;gap:64px}
+.visita p{max-width:36ch;margin:18px 0 22px;font-size:21px}
+figure{margin:0}
+figure img{display:block;width:100%;aspect-ratio:16/7;object-fit:cover}
+figcaption,footer{padding:12px var(--lado);font-size:15px}
+footer{padding-bottom:40px}
+footer a{margin-right:20px}
+@media (max-width:820px){
+ .semana{grid-template-columns:1fr;gap:6px;margin:36px 0 0;padding-bottom:40px}
+ .semana li{flex-direction:row;align-items:center;height:auto;padding:13px 24px;border-radius:0 999px 999px 0}
+ .fechado{width:78%}
+ .visita{grid-template-columns:1fr;gap:48px;padding-block:60px}
+ figure img{aspect-ratio:4/3}
+}
+/* Movimento: só para quem não pediu para reduzir. */
+@media (prefers-reduced-motion:no-preference){
+ .botao{transition:transform .18s,background-color .2s,color .2s}
+ .botao:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *,.espera:not(.anda)::before,.espera:not(.anda)::after,.espera:not(.anda) *::before{animation-play-state:paused!important}
+ /* Os dias crescem até a altura certa. */
+ .semana li{transition:background-color .3s,color .3s;animation:da-ponta .8s cubic-bezier(.2,.8,.2,1) both}
+ .semana li:nth-child(2){animation-delay:.07s}.semana li:nth-child(3){animation-delay:.14s}.semana li:nth-child(4){animation-delay:.21s}
+ .semana li:nth-child(5){animation-delay:.28s}.semana li:nth-child(6){animation-delay:.35s}.semana li:nth-child(7){animation-delay:.42s}
+ @keyframes da-ponta{from{transform:translateX(-24px)}}
+ @media (min-width:821px){
+  .semana{min-height:310px}
+  .semana li{animation-name:nascer;animation-timing-function:cubic-bezier(.3,1.2,.5,1)}
+ }
+ @keyframes nascer{from{height:150px}}
+ figure.espera img{animation:arco 1.3s cubic-bezier(.3,.8,.2,1) both}
+ @keyframes arco{from{clip-path:inset(0 14% 0 14% round 300px 300px 0 0)}to{clip-path:inset(0 0 0 0 round 0 0 0 0)}}
+}
+</style>
+</head>
+<body>
+<p class="demo">Prévia independente, sem afiliação com o Aura Meireles. A foto é ilustrativa.</p>
+<header>Aura Meireles</header>
+<main>
+ <section class="abertura">
+  <div class="chamada">
+   <h1>Qual dia fica<br>bom para você?</h1>
+   <a class="botao" href="https://link.corthy.com/558531040555">Agendar horário</a>
+  </div>
+  <ul class="semana">
+   <li class="fechado" data-dia="1"><strong>Segunda</strong><span>Fechado</span></li>
+   <li class="aberto" data-dia="2"><strong>Terça</strong><span>9h às 19h</span></li>
+   <li class="aberto" data-dia="3"><strong>Quarta</strong><span>9h às 19h</span></li>
+   <li class="aberto" data-dia="4"><strong>Quinta</strong><span>9h às 19h</span></li>
+   <li class="aberto" data-dia="5"><strong>Sexta</strong><span>9h às 19h</span></li>
+   <li class="aberto" data-dia="6"><strong>Sábado</strong><span>9h às 19h</span></li>
+   <li class="fechado" data-dia="0"><strong>Domingo</strong><span>Fechado</span></li>
+  </ul>
+ </section>
+ <section class="visita">
+  <div>
+   <h2>No Meireles</h2>
+   <p>Av. Antônio Justa, 3451, loja 3. Meireles, Fortaleza.</p>
+   <a href="https://wa.me/558531040555">Falar pelo WhatsApp</a>
+  </div>
+  <div>
+   <h2>Pacotes</h2>
+   <p>Veja as opções na loja do salão antes de marcar.</p>
+   <a href="https://loja.infinitepay.io/salaoaura">Ver pacotes</a>
+  </div>
+ </section>
+ <figure data-anima>
+  <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Foto ilustrativa de um salão com cadeiras e espelhos" loading="lazy">
+  <figcaption>Foto ilustrativa</figcaption>
+ </figure>
+</main>
+<footer><a href="https://www.instagram.com/aurameirelessalao/">Instagram</a><a href="https://linktr.ee/salaoaura">Todos os links do salão</a></footer>
+<script>
+(function () {
+  var nomes = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  var hoje = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Fortaleza', weekday: 'short' }).format(new Date());
+  var item = document.querySelector('[data-dia="' + nomes.indexOf(hoje) + '"]');
+  if (item) item.classList.add('hoje');
+})();
+</script>
+<script>
+// Cada [data-anima] começa a se mover quando aparece na tela. Sem este script, a página fica completa e parada.
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
+</body>
+</html>

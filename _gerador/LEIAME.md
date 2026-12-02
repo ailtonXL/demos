@@ -15,4 +15,5 @@
 - Para animar só quando a seção aparecer, use `data-anima` no HTML e comece o seletor por `.espera` (exemplo: `.servicos.espera li`). `movimento.html` cuida do resto. Sem JavaScript, a seção aparece parada e completa.
 - Salões, nail e lash não usam o gerador. Edite o `index.html` de cada demo, que já traz uma cópia do script de `movimento.html`.
 - Campos opcionais: `h1`, `cta`, `cta_link`, `wa_link`, `sem_whatsapp`, `unidade1`, `unidade2`, `arte`, `foto`, `registro` e `noindex`. Use `noindex: true` em todo demo novo.
+- Prévia do link: depois de gerar ou editar um demo, rode `python compartilhar.py slug` com o servidor local na porta 8765. Ele cria `og.jpg` (a imagem que aparece no WhatsApp e no Instagram) e `favicon.svg`, e põe as tags no `<head>`. Demo novo precisa de uma linha em `MARCAS` com as cores do ícone.
 - Dentistas: sem fotos de pacientes, depoimentos ou promessa de resultado. Confirme nome e CRO antes de publicar o site do cliente.

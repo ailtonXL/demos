@@ -16,11 +16,12 @@ body{margin:0;background:var(--ambar);color:var(--castanho);font:18px/1.6 Anybod
 a{color:inherit;text-underline-offset:4px}
 :focus-visible{outline:3px solid var(--castanho);outline-offset:4px}
 .demo{margin:0;padding:9px 16px;text-align:center;font-size:14px;background:var(--luz)}
-.cena{position:relative;margin:0;padding:58px 0 48px;background:var(--castanho);color:var(--luz)}
-.cena img{display:block;width:100%;max-width:1120px;height:auto;aspect-ratio:3.1;object-fit:cover;object-position:50% 43%;margin:auto}
+.cena{position:relative;margin:0;padding:54px 0 40px;background:var(--castanho);color:var(--luz)}
+/* Faixa baixa: o título precisa aparecer na primeira tela. */
+.cena img{display:block;width:100%;max-width:1120px;height:auto;max-height:42vh;aspect-ratio:4;object-fit:cover;object-position:50% 46%;margin:auto}
 .cena strong{position:absolute;left:var(--lado);top:13px;font-size:20px}
 figcaption{position:absolute;right:var(--lado);bottom:10px;font-size:14px}
-.texto{display:grid;grid-template-columns:1.7fr 1fr;gap:56px;align-items:end;padding:36px var(--lado) 80px}
+.texto{display:grid;grid-template-columns:1.7fr 1fr;gap:56px;align-items:end;padding:28px var(--lado) 80px}
 .texto>*{min-width:0}
 h1{font-size:clamp(32px,4.1vw,52px);font-weight:800;font-stretch:120%;line-height:1.04;letter-spacing:-.035em;margin:0;text-wrap:balance}
 .texto p{margin:0 0 20px;font-size:20px}
@@ -32,7 +33,7 @@ h2{font-size:clamp(28px,3.6vw,46px);font-weight:800;font-stretch:130%;line-heigh
 footer{padding:24px var(--lado) 40px;font-size:16px}
 @media (max-width:760px){
  .texto{grid-template-columns:1fr;gap:28px;padding-block:36px 64px}
- .cena img{aspect-ratio:1.5}
+ .cena img{aspect-ratio:1.8;max-height:none}
 }
 /* Movimento: só para quem não pediu para reduzir. */
 @media (prefers-reduced-motion:no-preference){
@@ -49,6 +50,18 @@ footer{padding:24px var(--lado) 40px;font-size:16px}
  @keyframes alargar{from{font-stretch:75%}}
 }
 </style>
+<!--compartilhar-->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Karol Lash, extensão de cílios">
+<meta property="og:description" content="Extensão de cílios com Karol Lash, na Vila Gadelha. Marque seu horário pelo Instagram.">
+<meta property="og:url" content="https://ailtonxl.github.io/demos/karol-lash/">
+<meta property="og:image" content="https://ailtonxl.github.io/demos/karol-lash/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#32160B">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!--/compartilhar-->
 </head>
 <body>
 <p class="demo">Prévia independente, sem afiliação com Karol Lash. A imagem foi gerada para esta prévia.</p>

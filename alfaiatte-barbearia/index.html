@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Alfaiatte Barbearia, em Tambaú, João Pessoa</title>
+<meta name="description" content="Alfaiatte Barbearia, na Av. Senador Ruy Carneiro, 525, em Tambaú. Segunda a sábado, das 8h às 19h.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Albert+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--casimira:#163A33;--risca:rgba(255,255,255,.07);--fita:#F2C94C;--giz:#F4F1E8;--linha:#0E2621;--lado:max(24px,calc(50% - 560px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--casimira);color:var(--giz);font:17px/1.65 "Albert Sans",sans-serif}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--fita);outline-offset:4px}
+.demo{margin:0;padding:9px 16px;text-align:center;font-size:13px;background:var(--fita);color:var(--linha)}
+/* Tecido risca de giz no fundo da abertura. */
+.abertura{background:repeating-linear-gradient(90deg,transparent 0 46px,var(--risca) 46px 47px),var(--casimira);padding:0 0 88px;overflow-x:clip}
+.fita{display:block;width:100%;height:58px}
+.fita rect{fill:var(--fita)}
+.fita line{stroke:var(--linha);stroke-width:2}
+.fita text{fill:var(--linha);font:700 13px "Albert Sans",sans-serif}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px var(--lado)}
+.topo strong{font:400 24px/1 Gloock,serif}
+.chamada{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;padding:32px var(--lado) 0}
+.chamada>*{min-width:0}
+h1{font:400 clamp(48px,7vw,96px)/1.02 Gloock,serif;margin:0 0 22px;letter-spacing:-.01em;text-wrap:balance}
+.chamada p{font-size:20px;max-width:36ch;margin:0 0 30px}
+.botao{display:inline-block;padding:15px 24px;border-radius:3px;background:var(--fita);color:var(--linha);font-weight:700;text-decoration:none}
+.botao:hover{text-decoration:underline}
+/* A etiqueta pendurada lista os serviços. */
+.etiqueta{position:relative;background:var(--giz);color:var(--linha);padding:44px 32px 32px;border-radius:6px 6px 26px 26px;transform-origin:50% 0}
+.etiqueta::before{content:"";position:absolute;top:16px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--casimira)}
+.etiqueta h2{font:400 26px/1.2 Gloock,serif;margin:12px 0 14px;text-align:center}
+.etiqueta ul{list-style:none;margin:0;padding:0}
+.etiqueta li{padding:10px 0;border-top:1px dashed #8FA39D;font-weight:600}
+.etiqueta p{margin:14px 0 0;font-size:14px;text-align:center}
+.nota{margin:0;padding:72px var(--lado);font:400 clamp(30px,4vw,48px)/1.2 Gloock,serif}
+.nota small{display:block;margin-top:12px;font:400 17px/1.6 "Albert Sans",sans-serif}
+.visita{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:80px var(--lado);background:var(--giz);color:var(--linha)}
+.visita :focus-visible{outline-color:var(--casimira)}
+.visita h2{font:400 clamp(32px,4vw,48px)/1.1 Gloock,serif;margin:0 0 18px}
+.visita address{font-style:normal;margin:0 0 20px}
+.visita .botao{background:var(--casimira);color:var(--giz)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px var(--lado) 40px;font-size:15px}
+@media (max-width:760px){
+ .chamada{grid-template-columns:1fr;gap:44px}
+ .abertura{padding-bottom:64px}
+ .visita{grid-template-columns:1fr;gap:40px;padding-block:60px}
+ .nota{padding-block:56px}
+}
+@media (prefers-reduced-motion:no-preference){
+ .botao{transition:transform .18s}
+ .botao:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *{animation-play-state:paused!important}
+ /* A fita métrica desenrola, e a etiqueta balança até parar. */
+ .fita>g{animation:desenrolar 1.4s cubic-bezier(.3,.8,.2,1) both}
+ @keyframes desenrolar{from{transform:scaleX(.04)}}
+ .etiqueta{animation:balanco 2.4s .8s ease-in-out both}
+ @keyframes balanco{0%{transform:rotate(5deg)}30%{transform:rotate(-3deg)}55%{transform:rotate(1.6deg)}80%{transform:rotate(-.6deg)}to{transform:none}}
+ .nota{overflow-x:clip}
+ .nota.espera{animation:alinhavo 1s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes alinhavo{from{transform:translateX(-36px)}}
+}
+</style>
+</head>
+<body>
+<p class="demo">Prévia gratuita criada para a Alfaiatte Barbearia. Não é o site oficial.</p>
+<main>
+ <section class="abertura">
+  <svg class="fita" viewBox="0 0 1200 58" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+   <g>
+    <rect width="1200" height="58"/>
+    <g id="cm"></g>
+   </g>
+  </svg>
+  <div class="topo"><strong>Alfaiatte</strong><a href="https://www.instagram.com/alfaiattebarbearia/">Instagram</a></div>
+  <div class="chamada">
+   <div>
+    <h1>Cortes que vestem como alfaiataria.</h1>
+    <p>Atendimento personalizado, atento a cada detalhe, na Av. Senador Ruy Carneiro, em Tambaú.</p>
+    <a class="botao" href="https://wa.me/message/QSGLFE3YQ3B5I1">Agendar pelo WhatsApp</a>
+   </div>
+   <div class="etiqueta">
+    <h2>Feito sob medida</h2>
+    <ul>
+     <li>Cortes clássicos e modernos</li>
+     <li>Barba</li>
+     <li>Visagismo masculino</li>
+     <li>Tratamentos capilares</li>
+    </ul>
+    <p>Valores pelo WhatsApp.</p>
+   </div>
+  </div>
+ </section>
+ <p class="nota" data-anima>“Atendimento excelente, com um cuidado personalizado e atento a cada detalhe.”<small>5,0 no Google, com 69 avaliações</small></p>
+ <section class="visita">
+  <div>
+   <h2>Em Tambaú</h2>
+   <address>Av. Senador Ruy Carneiro, 525. Tambaú, João Pessoa.</address>
+   <a class="botao" href="https://www.google.com/maps/search/?api=1&amp;query=Alfaiatte+Barbearia+Av.+Senador+Ruy+Carneiro+525+Jo%C3%A3o+Pessoa">Abrir no mapa</a>
+  </div>
+  <div>
+   <h2>Horários</h2>
+   <p>Segunda a sábado, das 8h às 19h. Domingo, fechado.</p>
+   <a href="tel:+5583996502661">Ligar para (83) 99650-2661</a>
+  </div>
+ </section>
+</main>
+<footer><span>Alfaiatte Barbearia, Tambaú</span><a href="https://www.instagram.com/alfaiattebarbearia/">@alfaiattebarbearia</a></footer>
+<script>
+// Marcas de centímetro da fita métrica.
+(function () {
+  var g = document.getElementById('cm'), ns = 'http://www.w3.org/2000/svg';
+  for (var i = 0; i <= 120; i++) {
+    var x = 6 + i * 10, l = document.createElementNS(ns, 'line');
+    l.setAttribute('x1', x); l.setAttribute('x2', x);
+    l.setAttribute('y1', 0); l.setAttribute('y2', i % 10 === 0 ? 26 : i % 5 === 0 ? 18 : 11);
+    g.appendChild(l);
+    if (i % 10 === 0 && i) {
+      var t = document.createElementNS(ns, 'text');
+      t.setAttribute('x', x + 4); t.setAttribute('y', 44); t.textContent = i / 10;
+      g.appendChild(t);
+    }
+  }
+})();
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
+</body>
+</html>

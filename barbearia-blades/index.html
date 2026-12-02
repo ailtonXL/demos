@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Barbearia Blades, barbearia em Tambaú, João Pessoa</title>
+<meta name="description" content="Barbearia Blades, na Av. Nego, 96, em Tambaú. Terça a sábado, das 9h às 19h. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--aco:#D9DEE2;--grafite:#16191C;--meio:#2A3036;--brasa:#FF5A1F;--lado:max(24px,calc(50% - 560px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--aco);color:var(--grafite);font:17px/1.6 Manrope,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--brasa);outline-offset:4px}
+.demo{margin:0;padding:9px 16px;text-align:center;font-size:13px;background:var(--grafite);color:#fff}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px var(--lado);background:var(--grafite);color:#fff}
+header strong{font:900 26px/1 "Big Shoulders Display",sans-serif;letter-spacing:.02em}
+.botao{display:inline-block;padding:15px 24px;border-radius:2px;background:var(--brasa);color:var(--grafite);font-weight:800;text-decoration:none}
+.botao:hover{text-decoration:underline}
+header .botao{padding:10px 18px}
+/* A abertura é cortada na diagonal: o grafite em cima, o aço embaixo. */
+.abertura{position:relative;background:var(--grafite);color:#fff;padding:40px var(--lado) 0;overflow:hidden}
+.abertura h1{position:relative;font:900 clamp(64px,11vw,156px)/.86 "Big Shoulders Display",sans-serif;margin:0;max-width:9ch}
+.abertura p{position:relative;max-width:36ch;font-size:20px;margin:22px 0 28px;color:#C9D0D6}
+.corte{position:relative;display:block;width:calc(100% + 2 * var(--lado));margin:56px calc(-1 * var(--lado)) 0;height:120px}
+.corte path{fill:var(--aco)}
+.corte line{stroke:var(--brasa);stroke-width:4}
+.nota{font:900 clamp(40px,5vw,64px)/1 "Big Shoulders Display",sans-serif;margin:0 var(--lado);padding-top:56px}
+.nota span{color:#C2410C}
+.provas{list-style:none;margin:0;padding:24px var(--lado) 88px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.provas li{font-size:21px;line-height:1.4;font-weight:600}
+.provas small{display:block;margin-top:10px;font-size:14px;font-weight:400;color:var(--meio)}
+.visita{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:80px var(--lado);background:var(--meio);color:#fff}
+h2{font:900 clamp(40px,5vw,64px)/.95 "Big Shoulders Display",sans-serif;margin:0 0 20px}
+.horas{list-style:none;padding:0;margin:0 0 24px}
+.horas li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #4A535C}
+.horas li span:last-child{color:#C9D0D6}
+.visita address{font-style:normal;margin:0 0 20px;color:#C9D0D6}
+.visita .botao.claro{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff;margin-left:8px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px var(--lado) 40px;font-size:15px}
+@media (max-width:760px){
+ header .botao{display:none}
+ .corte{height:70px;margin-top:40px}
+ .provas{grid-template-columns:1fr;gap:28px;padding-bottom:64px}
+ .visita{grid-template-columns:1fr;gap:40px;padding-block:60px}
+ .visita .botao.claro{margin:12px 0 0}
+}
+@media (prefers-reduced-motion:no-preference){
+ .botao{transition:transform .18s}
+ .botao:active{transform:scale(.96)}
+ .espera:not(.anda),.espera:not(.anda) *{animation-play-state:paused!important}
+ /* A lâmina passa e deixa o corte. */
+ .corte line{stroke-dasharray:1 1;animation:lamina .9s .25s cubic-bezier(.7,0,.2,1) both}
+ @keyframes lamina{from{stroke-dashoffset:1}}
+ .corte path{animation:abrir .7s 1s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes abrir{from{transform:translateY(14px)}}
+ .abertura h1{animation:deslizar 1s .1s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes deslizar{from{transform:translateX(-28px)}}
+ .provas.espera li{animation:subir .8s cubic-bezier(.2,.8,.2,1) both}
+ .provas.espera li:nth-child(2){animation-delay:.12s}
+ .provas.espera li:nth-child(3){animation-delay:.24s}
+ @keyframes subir{from{transform:translateY(24px)}}
+ .visita.espera h2{animation:deslizar .9s cubic-bezier(.2,.8,.2,1) both}
+}
+</style>
+</head>
+<body>
+<p class="demo">Prévia gratuita criada para a Barbearia Blades. Não é o site oficial.</p>
+<header><strong>Barbearia Blades</strong><a class="botao" href="https://wa.me/5583986417300">Agendar</a></header>
+<main>
+ <section class="abertura">
+  <h1>O corte certo, de primeira.</h1>
+  <p>Ambiente climatizado, com música, na Av. Nego, em Tambaú. Terça a sábado, das 9h às 19h.</p>
+  <a class="botao" href="https://wa.me/5583986417300">Agendar pelo WhatsApp</a>
+  <svg class="corte" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+   <path d="M0 120L1200 0V120Z"/>
+   <line pathLength="1" x1="0" y1="120" x2="1200" y2="0"/>
+  </svg>
+ </section>
+ <p class="nota"><span>5,0</span> no Google, com 273 avaliações</p>
+ <ul class="provas" data-anima aria-label="Trechos de avaliações no Google">
+  <li>“Acertou em cheio já no primeiro atendimento.”<small>Cliente há 2 anos</small></li>
+  <li>“A equipe sempre inovando nos cortes.”<small>Avaliação no Google</small></li>
+  <li>“Sou cliente fiel há dez anos e o atendimento só melhora.”<small>Avaliação no Google</small></li>
+ </ul>
+ <section class="visita" data-anima>
+  <div>
+   <h2>Horários</h2>
+   <ul class="horas">
+    <li><span>Terça a sábado</span><span>9h às 19h</span></li>
+    <li><span>Domingo e segunda</span><span>Fechado</span></li>
+   </ul>
+  </div>
+  <div>
+   <h2>Em Tambaú</h2>
+   <address>Av. Nego, 96, sala 115. Tambaú, João Pessoa.</address>
+   <a class="botao" href="https://wa.me/5583986417300">Agendar pelo WhatsApp</a>
+   <a class="botao claro" href="https://www.google.com/maps/search/?api=1&amp;query=Barbearia+Blades+Av.+Nego+96+Tamba%C3%BA+Jo%C3%A3o+Pessoa">Abrir no mapa</a>
+  </div>
+ </section>
+</main>
+<footer><span>Barbearia Blades, Tambaú</span><a href="tel:+5583987435297">(83) 98743-5297</a><a href="https://www.instagram.com/barbearia_blades/">Instagram</a></footer>
+<script>
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var olho = new IntersectionObserver(function (itens) {
+    itens.forEach(function (i) {
+      if (!i.isIntersecting) return;
+      i.target.classList.add('anda');
+      olho.unobserve(i.target);
+    });
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-anima]').forEach(function (alvo) {
+    alvo.classList.add('espera');
+    olho.observe(alvo);
+  });
+})();
+</script>
+</body>
+</html>

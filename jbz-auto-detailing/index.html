@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>JBZ Auto Detailing | Mobile car detailing in Austell, GA</title>
+<meta name="description" content="Veteran-owned mobile detailing in Austell and the west Atlanta metro. JB details your car at your home or office, often the same day. 4.9 stars on Google.">
+<meta property="og:title" content="JBZ Auto Detailing">
+<meta property="og:description" content="Mobile car detailing in Austell, GA. 4.9 ★ on Google, veteran-owned.">
+<meta property="og:image" content="https://ailtonxl.github.io/demos/jbz-auto-detailing/og.jpg">
+<meta name="theme-color" content="#2B2E33">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-800.webp" imagesrcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" imagesizes="100vw">
+<style>
+:root{
+  --concrete:#E4E2DD;
+  --asphalt:#2B2E33;
+  --paint:#000;
+  --sign:#D7262E;
+  --chrome:#B8BEC6;
+  --white:#fff;
+  --side:max(20px,calc(50% - 580px));
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--concrete);color:var(--asphalt);font:17px/1.6 Archivo,system-ui,sans-serif;font-stretch:100%}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--sign);outline-offset:3px}
+
+.demo{margin:0;padding:8px 16px;text-align:center;font-size:14px;background:var(--white)}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--side);background:var(--asphalt);color:var(--white)}
+.brand{font-weight:900;font-stretch:125%;font-size:19px;letter-spacing:-.01em;text-decoration:none}
+.brand span{color:var(--sign)}
+.top .tel{font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
+.top .tel:hover{text-decoration:underline}
+
+/* Hero: the photo, then the headline sitting on black paint with its reflection under it. */
+.hero{background:var(--paint);color:var(--white)}
+.hero picture img{width:100%;aspect-ratio:4/3;max-height:56vh;object-fit:cover;object-position:50% 62%}
+@media (max-width:820px){.hero picture img{max-height:none}}
+.paint{padding:28px var(--side) 0;overflow:hidden}
+.headline,.mirror{margin:0;font-weight:900;font-stretch:125%;font-size:clamp(40px,7.6vw,96px);line-height:.94;letter-spacing:-.035em;max-width:13ch;text-wrap:balance}
+.mirror{height:1.05em;overflow:hidden;margin-top:-.02em;color:var(--chrome);opacity:.6;filter:blur(.6px);
+  -webkit-mask-image:linear-gradient(to bottom,#000 10%,transparent 95%);mask-image:linear-gradient(to bottom,#000 10%,transparent 95%);
+  pointer-events:none;user-select:none}
+/* Flip the whole copy, then show only its first (formerly last) line */
+.mirror span{display:block;transform:scaleY(-1)}
+.lead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 56px;align-items:end;padding:8px var(--side) 56px}
+.lead p{margin:0;font-size:19px;max-width:44ch;color:#E7E9EC}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 22px;border-radius:6px;font-weight:700;font-size:17px;text-decoration:none;border:2px solid transparent}
+.btn-red{background:var(--sign);color:var(--white)}
+.btn-red:hover{background:#B81E25}
+.btn-line{border-color:var(--chrome);color:var(--white)}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn svg{width:20px;height:20px;flex:none}
+
+@media (prefers-reduced-motion:no-preference){
+  .mirror{animation:wax 1.4s .5s both cubic-bezier(.2,.7,.2,1)}
+  @keyframes wax{from{opacity:0;filter:blur(8px)}to{opacity:.6;filter:blur(.6px)}}
+}
+
+/* Facts from Google */
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0 var(--side);background:var(--white)}
+.facts div{padding:26px 24px 26px 0;border-right:1px solid #D3D1CB}
+.facts div+div{padding-left:24px}
+.facts div:last-child{border-right:0}
+.facts dt{font-weight:800;font-stretch:118%;font-size:26px;line-height:1.1;letter-spacing:-.02em}
+.facts dd{margin:4px 0 0;font-size:15px;color:#5A5E64}
+.star{color:var(--sign)}
+
+.block{padding:80px var(--side)}
+h2{margin:0 0 28px;font-weight:900;font-stretch:122%;font-size:clamp(30px,4.4vw,52px);line-height:1;letter-spacing:-.03em;text-wrap:balance;max-width:18ch}
+
+/* Services: plain list, not cards */
+.services ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.services li{padding:22px 0;border-top:2px solid var(--asphalt)}
+.services h3{margin:0 0 6px;font-size:21px;font-weight:800;font-stretch:110%;letter-spacing:-.01em}
+.services p{margin:0;max-width:46ch}
+
+/* Booking: a real sequence */
+.steps{background:var(--asphalt);color:var(--white)}
+.steps ol{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:block;font-weight:900;font-stretch:125%;font-size:64px;line-height:1;color:var(--sign);margin-bottom:10px}
+.steps h3{margin:0 0 6px;font-size:21px;font-weight:800}
+.steps p{margin:0;color:#D6D9DD}
+
+/* Gallery */
+.block.work{padding-right:0}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--side) 14px 0;scrollbar-width:thin}
+.reel figure{flex:0 0 min(78vw,420px);margin:0;scroll-snap-align:start}
+.reel img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;background:#ccc}
+.reel figcaption{font-size:15px;margin-top:8px;color:#5A5E64}
+
+/* Reviews */
+.reviews{background:var(--white)}
+.big-quote{margin:0 0 48px;max-width:30ch}
+.big-quote p{margin:0;font-weight:800;font-stretch:112%;font-size:clamp(26px,3.4vw,40px);line-height:1.15;letter-spacing:-.02em}
+.big-quote footer,.quotes footer{margin-top:12px;font-size:15px;color:#5A5E64}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px}
+.quotes blockquote{margin:0;padding-left:18px;border-left:3px solid var(--sign)}
+.quotes p{margin:0;max-width:50ch}
+.more{display:inline-block;margin-top:40px;font-weight:700}
+
+/* Hours */
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.visit h2{margin-bottom:16px}
+.visit p{margin:0 0 18px;max-width:42ch}
+table{border-collapse:collapse;width:100%;max-width:420px}
+td{padding:9px 0;border-bottom:1px solid #C9C7C1}
+td+td{text-align:right;font-variant-numeric:tabular-nums}
+tr.today td{font-weight:800}
+.sign-photo{border-radius:4px}
+
+.final{background:var(--paint);color:var(--white)}
+.final h2{max-width:22ch}
+.final .phone{display:block;font-weight:900;font-stretch:125%;font-size:clamp(36px,8vw,104px);line-height:1;letter-spacing:-.03em;text-decoration:none;margin:4px 0 32px}
+.final .phone:hover{color:var(--chrome)}
+
+.foot{margin:0;padding:28px var(--side) 40px;font-size:14px;color:#5A5E64}
+
+/* Mobile action bar */
+.bar{display:none}
+@media (max-width:820px){
+  .lead{grid-template-columns:1fr;padding-bottom:44px}
+  .facts{grid-template-columns:1fr}
+  .facts div,.facts div+div{padding:18px 0;border-right:0;border-bottom:1px solid #D3D1CB}
+  .facts div:last-child{border-bottom:0}
+  .block{padding:60px var(--side)}
+  .services ul,.quotes,.visit{grid-template-columns:1fr}
+  .steps ol{grid-template-columns:1fr;gap:28px}
+  .steps li{display:grid;grid-template-columns:52px 1fr;column-gap:12px}
+  .steps li::before{grid-row:span 2;font-size:48px;margin:0}
+  .top .tel{display:none}
+  .foot{padding-bottom:110px}
+  .bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:5;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--asphalt)}
+  .bar .btn{min-height:48px;padding:10px;font-size:16px}
+}
+</style>
+</head>
+<body>
+<p class="demo">Website preview made for JBZ Auto Detailing</p>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="JBZ Auto Detailing, back to top">JBZ <span>Auto</span> Detailing</a>
+  <a class="tel" href="tel:+14706952325">(470) 695-2325</a>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <picture>
+      <source srcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" sizes="100vw" type="image/webp">
+      <img src="img/hero-800.webp" width="1600" height="1204" alt="A black Dodge Charger with a fresh detail, parked in a customer's driveway" fetchpriority="high">
+    </picture>
+    <div class="paint">
+      <h1 class="headline">Your driveway is the detail shop.</h1>
+      <p class="mirror" aria-hidden="true"><span>Your driveway is the detail shop.</span></p>
+    </div>
+    <div class="lead">
+      <p>JB brings a full interior and exterior detail to your home or office, often the same day you call. Veteran-owned and based in Austell, GA.</p>
+      <div class="actions">
+        <a class="btn btn-red" href="https://wa.me/14706952325?text=Hi%20JB!%20I%27d%20like%20a%20quote%20for%20a%20detail.">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z"/></svg>
+          Text JB for a quote
+        </a>
+        <a class="btn btn-line" href="tel:+14706952325">Call (470) 695-2325</a>
+      </div>
+    </div>
+  </div>
+
+  <dl class="facts">
+    <div><dt><span class="star" aria-hidden="true">★</span> 4.9 out of 5</dt><dd>from 48 reviews on Google</dd></div>
+    <div><dt>Same-day visits</dt><dd>when the schedule has room</dd></div>
+    <div><dt>Veteran-owned</dt><dd>and run by JB himself</dd></div>
+  </dl>
+
+  <section class="block services" aria-labelledby="services-title">
+    <h2 id="services-title">What JB takes care of</h2>
+    <ul>
+      <li><h3>Full detail, inside and out</h3><p>Hand wash, wheels, glass, dash, vents, seats and carpets. The whole car, done where it's parked.</p></li>
+      <li><h3>Carpet and seat shampoo</h3><p>Spills, mud, kids, dogs. Fabric and carpet get deep cleaned, not just vacuumed.</p></li>
+      <li><h3>Ceramic coating</h3><p>A hard, glossy layer that keeps the paint shining and makes the next wash easier.</p></li>
+      <li><h3>Trade-in and resale prep</h3><p>One customer had their Mustang detailed before trading it in and says it likely got them a better offer.</p></li>
+      <li><h3>Every car in the driveway</h3><p>Two cars, a truck and the family SUV in one visit. Many customers book JB for all their vehicles.</p></li>
+      <li><h3>Upkeep on a schedule</h3><p>Regulars have JB come back every few weeks so the car never gets "too far gone".</p></li>
+    </ul>
+  </section>
+
+  <section class="block steps" aria-labelledby="steps-title">
+    <h2 id="steps-title">Booking takes one text</h2>
+    <ol>
+      <li><h3>Send your car and address</h3><p>Text or call JB with the make, model and where it's parked.</p></li>
+      <li><h3>Pick a time</h3><p>Get your quote and a time that works. Same day when there's an opening.</p></li>
+      <li><h3>JB details it on site</h3><p>Stay home or keep working. Your car gets done right where it is.</p></li>
+    </ol>
+  </section>
+
+  <section class="block work" aria-labelledby="work-title">
+    <h2 id="work-title">Recent work</h2>
+    <div class="reel" tabindex="0" role="group" aria-label="Photos of cars detailed by JBZ, scroll sideways">
+      <figure><img src="img/jeep.webp" width="900" height="677" loading="lazy" alt="Silver Jeep Wrangler after a detail"><figcaption>Jeep Wrangler</figcaption></figure>
+      <figure><img src="img/mercedes.webp" width="900" height="677" loading="lazy" alt="Black Mercedes GLS shining after a detail"><figcaption>Mercedes GLS</figcaption></figure>
+      <figure><img src="img/gladiator.webp" width="900" height="677" loading="lazy" alt="White Jeep Gladiator after a detail"><figcaption>Jeep Gladiator</figcaption></figure>
+      <figure><img src="img/corvette.webp" width="900" height="540" loading="lazy" alt="Black Corvette with red wheels after a detail"><figcaption>Corvette</figcaption></figure>
+      <figure><img src="img/f250.webp" width="900" height="677" loading="lazy" alt="White Ford F-250 after a detail"><figcaption>Ford F-250</figcaption></figure>
+      <figure><img src="img/charger.webp" width="900" height="450" loading="lazy" alt="Grey Dodge Charger after a detail"><figcaption>Dodge Charger</figcaption></figure>
+      <figure><img src="img/malibu.webp" width="900" height="677" loading="lazy" alt="Silver Chevrolet Malibu after a detail"><figcaption>Chevy Malibu</figcaption></figure>
+      <figure><img src="img/gloss.webp" width="900" height="900" loading="lazy" alt="Close-up of a black hood reflecting shop lights after polishing"><figcaption>Paint after polish</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block reviews" aria-label="Customer reviews">
+    <blockquote class="big-quote">
+      <p>"I've been doing business with JB for over 2 decades and have never seen better work done by anyone."</p>
+      <footer>Brad S., Google review</footer>
+    </blockquote>
+    <div class="quotes">
+      <blockquote><p>"I called for a full service interior and exterior detailing to my house and JB was able to accommodate me same day at a reasonable price."</p><footer>Shade B.</footer></blockquote>
+      <blockquote><p>"He came to my home and did it same day. JB was nothing but professional. He used quality products and took his time to get to know me and what I needed for my vehicle."</p><footer>David T.</footer></blockquote>
+      <blockquote><p>"JB came out on very short notice and did a fantastic detailing and ceramic coat job. I couldn't be happier."</p><footer>Ted F.</footer></blockquote>
+      <blockquote><p>"They come out to me, save me tons of time, and charge a fair price. Couldn't ask for more."</p><footer>Michael R.</footer></blockquote>
+    </div>
+    <a class="more" href="https://www.google.com/maps/place/JBZ+Auto+Detailing/@33.7979077,-84.6032758,17z/data=!4m6!3m5!1s0x88f5231609930167:0x66536d549c5aa212!8m2!3d33.7979077!4d-84.6032758!16s%2Fg%2F11hy_2g6zl" target="_blank" rel="noopener">Read all 48 reviews on Google</a>
+  </section>
+
+  <section class="block visit" aria-labelledby="visit-title">
+    <div>
+      <h2 id="visit-title">Hours</h2>
+      <p>Based in Austell, GA. JB drives to customers across the west Atlanta metro.</p>
+      <table>
+        <tbody id="hours">
+          <tr data-d="1"><td>Monday</td><td>8 am – 7 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8 am – 7 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8 am – 7 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8 am – 7 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8 am – 6 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8 am – 7 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>9 am – 5 pm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <img class="sign-photo" src="img/sign.webp" width="900" height="677" loading="lazy" alt="The JBZ Auto Detailing roadside sign with the phone number 470-695-2325">
+  </section>
+
+  <section class="block final" aria-labelledby="final-title">
+    <h2 id="final-title">Ready for a car that looks like the photos?</h2>
+    <a class="phone" href="tel:+14706952325">(470) 695-2325</a>
+    <div class="actions">
+      <a class="btn btn-red" href="https://wa.me/14706952325?text=Hi%20JB!%20I%27d%20like%20a%20quote%20for%20a%20detail.">Text JB for a quote</a>
+    </div>
+  </section>
+</main>
+
+<p class="foot">JBZ Auto Detailing, Austell, GA. Veteran-owned.</p>
+
+<nav class="bar" aria-label="Contact JB">
+  <a class="btn btn-red" href="https://wa.me/14706952325?text=Hi%20JB!%20I%27d%20like%20a%20quote%20for%20a%20detail.">Text JB</a>
+  <a class="btn btn-line" href="tel:+14706952325">Call JB</a>
+</nav>
+
+<script>
+  // Highlight today's hours
+  var t = document.querySelector('#hours tr[data-d="' + new Date().getDay() + '"]');
+  if (t) t.className = 'today';
+</script>
+</body>
+</html>

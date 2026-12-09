@@ -34,9 +34,12 @@ a{color:inherit;text-underline-offset:4px}
 
 .demo{margin:0;padding:8px 16px;text-align:center;font-size:14px;background:var(--white)}
 
-.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px var(--side);background:var(--asphalt);color:var(--white)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:6px var(--side);background:var(--asphalt);color:var(--white)}
 .brand{font-weight:900;font-stretch:125%;font-size:19px;letter-spacing:-.01em;text-decoration:none}
-.brand span{color:var(--sign)}
+.brand span{color:#FF5C62} /* vermelho clareado: 4.5:1 sobre o asfalto */
+.top a{display:inline-flex;align-items:center;min-height:44px}
+.top :focus-visible{outline-color:var(--white)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .top .tel{font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
 .top .tel:hover{text-decoration:underline}
 
@@ -160,8 +163,8 @@ tr.today td{font-weight:800}
 <p class="demo">Website preview made for JBZ Auto Detailing</p>
 
 <header class="top">
-  <a class="brand" href="#top" aria-label="JBZ Auto Detailing, back to top">JBZ <span>Auto</span> Detailing</a>
-  <a class="tel" href="tel:+14706952325">(470) 695-2325</a>
+  <a class="brand" href="#top">JBZ <span>Auto</span> Detailing</a>
+  <a class="tel" href="tel:+14706952325"><span class="sr-only">Call JB at </span>(470) 695-2325</a>
 </header>
 
 <main id="top">

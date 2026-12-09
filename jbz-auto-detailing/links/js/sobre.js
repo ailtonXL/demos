@@ -33,7 +33,8 @@
     .from(".hero-ola", { y: 20, opacity: 0 }, .35)
     .from(".hero-foto img", { y: 90, scale: 1.07, opacity: 0, duration: 1.9 }, .35)
     .from(".hero .gota", { scale: 0, stagger: .15, ease: "back.out(1.5)", duration: 1.2 }, .9)
-    .from(".hero-cartao", { y: 70, opacity: 0, duration: 1.3 }, .8)
+    .from(".hero-cartao", { opacity: 0, duration: 1.3 }, .8)
+    .from(".hero-cartao > *", { y: 28, duration: 1.3 }, .8)
     .from(".topo", { yPercent: -160, duration: 1.2 }, .7);
 
   /* ---------- 1. abertura: o arco se abre ---------- */
@@ -153,7 +154,7 @@
 
   /* ---------- 7. boas-vindas ---------- */
   gsap.timeline({ scrollTrigger: { trigger: ".boasvindas", start: "top 80%", end: "bottom bottom", scrub: .8 } })
-    .from(".fim-texto h2", { y: 90, scale: .9, ease: "none" }, 0)
+    .from(".fim-texto", { y: 60, ease: "none" }, 0)
     .from(".fim-arco", { clipPath: "inset(62% 22% 0% 22% round 999px 999px 40px 40px)", ease: "none" }, 0)
     .from(".fim-foto img", { y: 120, ease: "none" }, 0);
 

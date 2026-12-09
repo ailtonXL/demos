@@ -56,3 +56,30 @@ h3 { font-weight: 700; letter-spacing: -.02em; }
   .arco { height: 60%; bottom: 12%; }
   .hero-titulo { top: 84px; }
 }
+
+/* ---------- celular ---------- */
+.topo { grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; }
+.topo .marca { justify-self: center; min-width: 0; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: clamp(.95rem, 4.3vw, 1.15rem); }
+.topo .btn { white-space: nowrap; padding-inline: 18px; }
+@media (max-width: 380px) { .topo .btn { padding-inline: 14px; font-size: .84rem; } }
+
+@media (max-width: 899px) {
+  .objetivo-lista li { font-size: clamp(1.45rem, 6.4vw, 2.4rem); padding: 14px 16px; }
+  .objetivo { gap: 22px; }
+  .fim-texto p { margin-top: 12px; }
+}
+@media (max-width: 899px) and (max-height: 700px) {
+  .objetivo-lista li { font-size: clamp(1.3rem, 5.6vw, 2rem); padding: 10px 14px; }
+  .hero-cartao { padding: 16px 60px 16px 20px; }
+  .hero-cartao p { font-size: 1.05rem; }
+  .hero-foto { bottom: calc(132px + env(safe-area-inset-bottom)); width: 96vw; }
+  /* links: tudo na primeira tela */
+  .bio { height: 100svh; }
+  .palco { min-height: 0; flex: 1 1 0; }
+  .retrato img { width: min(100%, 440px); }
+  .apresentacao { margin-bottom: 10px; padding: 8px 14px 10px; }
+  .apresentacao h1 { font-size: 2rem; }
+  .links { gap: 8px; }
+  .link { min-height: 54px; }
+  .registro { display: none; }
+}

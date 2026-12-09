@@ -1,0 +1,24 @@
+/* JBZ: concreto da garagem, asfalto, pintura preta e o vermelho da placa da JBZ */
+:root {
+  --branco: #ffffff;
+  --tom-50: #E4E2DD;   /* fundo: concreto claro */
+  --tom-200: #D9D7D2;
+  --tom-250: #CFCDC8;
+  --tom-300: #C2C0BB;
+  --tom-400: #A9A8A4;  /* arcos */
+  --tom-500: #8A8C8F;  /* cromado */
+  --tom-600: #D7262E;  /* vermelho da placa */
+  --tom-700: #B81F26;
+  --tom-800: #86161B;
+  --tinta: #2B2E33;        /* asfalto */
+  --tinta-suave: #4E5258;
+
+  --sombra-rgb: 20 22 26;
+  --tinta-rgb: 43 46 51;
+  --acento-rgb: 215 38 46;
+  --medio-rgb: 184 190 198;
+  --medio-escuro-rgb: 120 124 130;
+  --luz-rgb: 205 210 216;
+  --fundo-rgb: 228 226 221;
+  --reflexo-rgb: 235 240 245;
+}

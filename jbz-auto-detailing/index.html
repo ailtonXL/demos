@@ -93,9 +93,20 @@ h2{margin:0 0 28px;font-weight:900;font-stretch:122%;font-size:clamp(30px,4.4vw,
 .steps p{margin:0;color:#D6D9DD}
 
 /* Gallery */
-.block.work{padding-right:0}
-.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--side) 14px 0;scrollbar-width:thin}
-.reel figure{flex:0 0 min(78vw,420px);margin:0;scroll-snap-align:start}
+/* Conveyor: the strip holds the photos twice and slides left by exactly one set, so the loop never jumps. */
+.block.work{padding-left:0;padding-right:0}
+.work h2{margin-left:var(--side)}
+.reel{overflow:hidden}
+.track{display:flex;width:max-content;animation:belt 48s linear infinite}
+.set{display:flex;gap:14px;padding-right:14px}
+.reel:hover .track,.reel:focus-within .track{animation-play-state:paused}
+@keyframes belt{to{transform:translateX(-50%)}}
+.reel figure{flex:0 0 min(72vw,400px);margin:0}
+@media (prefers-reduced-motion:reduce){
+  .reel{overflow-x:auto}
+  .track{animation:none}
+  .set[aria-hidden]{display:none}
+}
 .reel img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;background:#ccc}
 .reel figcaption{font-size:15px;margin-top:8px;color:#5A5E64}
 
@@ -204,7 +215,9 @@ tr.today td{font-weight:800}
 
   <section class="block work" aria-labelledby="work-title">
     <h2 id="work-title">Recent work</h2>
-    <div class="reel" tabindex="0" role="group" aria-label="Photos of cars detailed by JBZ, scroll sideways">
+    <div class="reel" role="group" aria-label="Photos of cars detailed by JBZ">
+     <div class="track">
+      <div class="set">
       <figure><img src="img/jeep.webp" width="900" height="677" loading="lazy" alt="Silver Jeep Wrangler after a detail"><figcaption>Jeep Wrangler</figcaption></figure>
       <figure><img src="img/mercedes.webp" width="900" height="677" loading="lazy" alt="Black Mercedes GLS shining after a detail"><figcaption>Mercedes GLS</figcaption></figure>
       <figure><img src="img/gladiator.webp" width="900" height="677" loading="lazy" alt="White Jeep Gladiator after a detail"><figcaption>Jeep Gladiator</figcaption></figure>
@@ -213,6 +226,8 @@ tr.today td{font-weight:800}
       <figure><img src="img/charger.webp" width="900" height="450" loading="lazy" alt="Grey Dodge Charger after a detail"><figcaption>Dodge Charger</figcaption></figure>
       <figure><img src="img/malibu.webp" width="900" height="677" loading="lazy" alt="Silver Chevrolet Malibu after a detail"><figcaption>Chevy Malibu</figcaption></figure>
       <figure><img src="img/gloss.webp" width="900" height="900" loading="lazy" alt="Close-up of a black hood reflecting shop lights after polishing"><figcaption>Paint after polish</figcaption></figure>
+      </div>
+     </div>
     </div>
   </section>
 
@@ -269,6 +284,15 @@ tr.today td{font-weight:800}
   // Highlight today's hours
   var t = document.querySelector('#hours tr[data-d="' + new Date().getDay() + '"]');
   if (t) t.className = 'today';
+  // Duplicate the photo set so the conveyor loops seamlessly; the copy is hidden from screen readers
+  var set = document.querySelector('.track .set');
+  if (set) {
+    var copy = set.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.querySelectorAll('img').forEach(function (i) { i.alt = ''; i.loading = 'eager'; });
+    set.querySelectorAll('img').forEach(function (i) { i.loading = 'eager'; });
+    set.parentNode.appendChild(copy);
+  }
 </script>
 </body>
 </html>
